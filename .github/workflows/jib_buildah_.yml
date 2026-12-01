@@ -39,7 +39,7 @@ jobs:
 
       # Setup Pack CLI for Cloud Native Buildpacks
       - name: Setup Pack CLI
-        uses: buildpacks/github-actions/setup-pack@v5.8.0
+        uses: buildpacks/github-actions/setup-pack@v6.2.1
 
       # Log in to Docker Hub for Buildah / Podman steps
       - name: Log in to Docker Hub for Buildah
