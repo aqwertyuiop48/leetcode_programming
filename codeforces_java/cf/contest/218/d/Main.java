@@ -28,7 +28,7 @@ public class Main {
             && ((LongUnaryOperator) i -> Long.valueOf(chain.applyAsLong(i, r)) instanceof Long c && c >= 0 && (c & ((1L << 40) - 1)) == n
                 ? Math.max(((c >> 40) + ((c >> 40) % 2 == 0 ? 2 : 1)) * 4000000 + i * 2, ((c >> 40) + ((c >> 40) % 2 == 0 ? 1 : 2)) * 4000000 + i * 2 + 1)
                 : -1L) instanceof LongUnaryOperator fk
-            ? (Long) LongStream.rangeClosed(1, r).parallel().map(i -> i < r ? fk.applyAsLong(i) : Math.max(kf.applyAsLong(ev.applyAsLong(i, r), i * 2), kf.applyAsLong(ev.applyAsLong(r, i), i * 2 + 1))).max().getAsLong() instanceof Long bestKey && bestKey >= 0
+            ? (Long) LongStream.rangeClosed(1, r).map(i -> i < r ? fk.applyAsLong(i) : Math.max(kf.applyAsLong(ev.applyAsLong(i, r), i * 2), kf.applyAsLong(ev.applyAsLong(r, i), i * 2 + 1))).max().getAsLong() instanceof Long bestKey && bestKey >= 0
                 && bl.get().apply((bestKey % 2 == 0) ? (bestKey % 4000000) / 2 : r, (bestKey % 2 == 0) ? r : (bestKey % 4000000) / 2) instanceof List<long[]> bestList
                 ? (n - bestList.size()) + "\n" + IntStream.iterate(bestList.size() - 1, i -> i >= 0, i -> i - 1).mapToObj(i -> String.valueOf((char) bestList.get(i)[0]).repeat((int) bestList.get(i)[1])).collect(Collectors.joining())
                 : "IMPOSSIBLE"
