@@ -4,10 +4,10 @@
  * [338] Counting Bits
  */
 
+// @lc code=start
 class Solution {
     public int[] countBits(int n) {
-        return IntStream.rangeClosed(0, n)
-                .map(i -> (int) Integer.toBinaryString(i).chars().filter(c -> c == '1').count())
-                .toArray();
+        return new int[n + 1] instanceof int[] a && IntStream.rangeClosed(1, n).allMatch(i -> (a[i] = a[i >> 1] + (i & 1)) >= 0) ? a : new int[0];
     }
 }
+// @lc code=end
