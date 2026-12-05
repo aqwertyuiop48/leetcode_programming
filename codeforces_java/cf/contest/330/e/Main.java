@@ -15,13 +15,17 @@ public class Main {
                 && IntStream.range(0, n).map(v -> IntStream.range(0, n).filter(u -> u != v).map(u -> 1 << pid.apply(u, v)).reduce(0, (x, y) -> x | y)).toArray() instanceof int[] vm
                 && IntStream.range(0, 1 << P).filter(mask -> (mask & orig) == 0 && Integer.bitCount(mask) == m && Arrays.stream(vm).allMatch(x -> Integer.bitCount(mask & x) <= 2)).findFirst() instanceof OptionalInt f
                 ? (f.isPresent() ? IntStream.range(0, n).boxed().flatMap(b -> IntStream.range(0, b).filter(a -> (f.getAsInt() >> (b * (b - 1) / 2 + a) & 1) != 0).mapToObj(a -> (a + 1) + " " + (b + 1))).collect(Collectors.joining("\n")) : "-1") : ""
-                : IntStream.range(0, m).mapToObj(i -> Math.min(t[2 + 2 * i], t[3 + 2 * i]) * (long) (n + 1) + Math.max(t[2 + 2 * i], t[3 + 2 * i])).collect(Collectors.toSet()) instanceof Set<Long> es
+                : new int[n + 1] instanceof int[] nb1 && new int[n + 1] instanceof int[] nb2
+                && IntStream.range(0, m).allMatch(i ->
+                    (nb1[t[2 + 2 * i]] == 0 ? (nb1[t[2 + 2 * i]] = t[3 + 2 * i]) : (nb2[t[2 + 2 * i]] = t[3 + 2 * i])) > 0
+                    && (nb1[t[3 + 2 * i]] == 0 ? (nb1[t[3 + 2 * i]] = t[2 + 2 * i]) : (nb2[t[3 + 2 * i]] = t[2 + 2 * i])) > 0)
                 && new Random(20130625L) instanceof Random rnd
-                && Stream.generate(() -> rnd.doubles(n).toArray() instanceof double[] key ? IntStream.range(0, n).boxed().sorted(Comparator.comparingDouble(i -> key[i])).mapToInt(i -> i + 1).toArray() : null).limit(20000)
-                    .filter(p -> IntStream.range(0, m).noneMatch(i -> es.contains(Math.min(p[i], p[(i + 1) % n]) * (long) (n + 1) + Math.max(p[i], p[(i + 1) % n])))).findFirst() instanceof Optional<int[]> res
-                ? (res.isPresent() ? IntStream.range(0, m).mapToObj(i -> res.get()[i] + " " + res.get()[(i + 1) % n]).collect(Collectors.joining("\n")) : "-1") : "") : "");
+                && IntStream.rangeClosed(1, n).toArray() instanceof int[] p
+                && new int[2] instanceof int[] tmp
+                && IntStream.range(0, 20000).filter(tr ->
+                    IntStream.iterate(n - 1, i -> i > 0, i -> i - 1).allMatch(i ->
+                        (tmp[1] = rnd.nextInt(i + 1)) >= 0 && (tmp[0] = p[i]) > 0 && (p[i] = p[tmp[1]]) > 0 && (p[tmp[1]] = tmp[0]) > 0)
+                    && IntStream.range(0, m).noneMatch(i -> nb1[p[i]] == p[(i + 1) % n] || nb2[p[i]] == p[(i + 1) % n])).findFirst() instanceof OptionalInt res
+                ? (res.isPresent() ? IntStream.range(0, m).mapToObj(i -> p[i] + " " + p[(i + 1) % n]).collect(Collectors.joining("\n")) : "-1") : "") : "");
     }
 }
-
-
-
