@@ -8,8 +8,11 @@ Steps: (To do in Github codespace)
     - paste entire content in terminal
 
 - cd codeforces_java
-- pyforces race 1 (or) for i in {651..750}; do pyforces race "$i"; done
+- pyforces race 1 (or) for i in {751..800}; do pyforces race "$i"; done
 - mv /home/codespace/cf/contest/* /workspaces/leetcode_programming/codeforces_java/cf/contest
+(or)
+- mv ~/cf/contest/* ~/Desktop/sreedhar/git4_/leetcode_programming/codeforces_java/cf/contest
+
 - chmod +x cf_java.sh
 - ./cf_java.sh 1 A all 87   (or)  ./cf_java.sh 1 A test && ./cf_java.sh 1 A submit 87
     - List submissions for a date and contest range: `python codeforces_api.py 2026-11-02 301 335`
