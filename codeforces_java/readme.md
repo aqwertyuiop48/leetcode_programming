@@ -8,7 +8,7 @@ Steps: (To do in Github codespace)
     - paste entire content in terminal
 
 - cd codeforces_java
-- pyforces race 1 (or) for i in {751..800}; do pyforces race "$i"; done
+- pyforces race 1 (or) for i in {801..850}; do pyforces race "$i"; done (or) for i in {801..850}; do python -m pyforces race "$i"; done
 - mv /home/codespace/cf/contest/* /workspaces/leetcode_programming/codeforces_java/cf/contest
 (or)
 - mv ~/cf/contest/* ~/Desktop/sreedhar/git4_/leetcode_programming/codeforces_java/cf/contest
