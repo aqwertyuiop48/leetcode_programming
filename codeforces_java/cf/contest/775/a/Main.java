@@ -40,6 +40,25 @@ public class Main {
                         && IntStream.range(0, n + m).anyMatch(x -> (x < n ? cu[x * K + bs[4]] != 0 && cu[x * K + bs[5]] == 0 : cv[(x - n) * K + bs[4]] != 0 && cv[(x - n) * K + bs[5]] == 0)
                                 && (pv[0] = x < n ? x : x - n) >= 0 && (pv[1] = x < n ? 0 : 1) >= 0
                                 && coll.test(0) && pv[4] % 2 == 1 && flip.test(0)))) || true)
+                && new long[]{System.nanoTime() + 350_000_000L} instanceof long[] dl && new int[128] instanceof int[] cst && new int[42] instanceof int[] cnt && new int[2] instanceof int[] imp && new int[2] instanceof int[] bd
+                && IntStream.range(0, 128).allMatch(k -> (Integer) (k == 0 ? 0 : 31 - Integer.numberOfLeadingZeros(k) - Integer.numberOfTrailingZeros(k) + 3) instanceof Integer w && (cst[k] = k == 0 ? 0 : w * w) >= 0)
+                && new int[n * 6] instanceof int[] gm && new int[m * 6] instanceof int[] pm
+                && IntStream.range(0, T).allMatch(e -> (gm[eu[e] * 6 + ec[e] / 7] |= 1 << (ec[e] % 7)) > 0 && (pm[ev[e] * 6 + ec[e] / 7] |= 1 << (ec[e] % 7)) > 0 && ++cnt[ec[e]] > 0)
+                && ((IntBinaryOperator) (e, b) -> (Integer) ec[e] instanceof Integer a && (gm[eu[e] * 6 + a / 7] ^= 1 << (a % 7)) >= 0 && (gm[eu[e] * 6 + b / 7] ^= 1 << (b % 7)) >= 0
+                        && (pm[ev[e] * 6 + a / 7] ^= 1 << (a % 7)) >= 0 && (pm[ev[e] * 6 + b / 7] ^= 1 << (b % 7)) >= 0 && --cnt[a] >= -1 && ++cnt[b] >= 0 && (ec[e] = b) >= 0 ? 0 : 0) instanceof IntBinaryOperator mv
+                && ((IntBinaryOperator) (e, ab) -> cst[gm[eu[e] * 6 + (ab >> 6) / 7]] + cst[pm[ev[e] * 6 + (ab >> 6) / 7]] + ((ab & 63) / 7 == (ab >> 6) / 7 ? 0 : cst[gm[eu[e] * 6 + (ab & 63) / 7]] + cst[pm[ev[e] * 6 + (ab & 63) / 7]])) instanceof IntBinaryOperator lc
+                && ((IntSupplier) () -> IntStream.range(0, n * 6).map(t -> cst[gm[t]]).sum() + IntStream.range(0, m * 6).map(t -> cst[pm[t]]).sum()) instanceof IntSupplier tot
+                && (IntStream.range(0, 100000).anyMatch(r -> !(System.nanoTime() < dl[0] && (imp[0] = 0) == 0
+                        && IntStream.range(0, 42).allMatch(s1 -> System.nanoTime() < dl[0] && IntStream.range(s1 + 1, 42).allMatch(s2 -> cnt[s1] + cnt[s2] == 0 || (bd[0] = tot.getAsInt()) >= 0
+                                && IntStream.range(0, T).allMatch(e -> ec[e] != s1 && ec[e] != s2 || mv.applyAsInt(e, ec[e] == s1 ? s2 : s1) == 0)
+                                && (tot.getAsInt() < bd[0] ? (imp[0] = 1) > 0
+                                        : IntStream.range(0, T).allMatch(e -> ec[e] != s1 && ec[e] != s2 || mv.applyAsInt(e, ec[e] == s1 ? s2 : s1) == 0))))
+                        && IntStream.range(0, T).allMatch(e -> System.nanoTime() < dl[0] && (Integer) ec[e] instanceof Integer s && (bd[0] = 0) == 0 && (bd[1] = -1) < 0
+                                && IntStream.range(0, 42).allMatch(t -> t == s || cnt[t] >= A || (gm[eu[e] * 6 + t / 7] >> (t % 7) & 1) != 0 || (pm[ev[e] * 6 + t / 7] >> (t % 7) & 1) != 0
+                                        || (Integer) lc.applyAsInt(e, s * 64 + t) instanceof Integer before && mv.applyAsInt(e, t) == 0 && (Integer) lc.applyAsInt(e, s * 64 + t) instanceof Integer after && mv.applyAsInt(e, s) == 0
+                                        && (after - before >= bd[0] || (bd[0] = after - before) < 0 && (bd[1] = t) >= 0))
+                                && (bd[1] < 0 || mv.applyAsInt(e, bd[1]) == 0 && (imp[0] = 1) > 0))
+                        && imp[0] == 1)) || true)
                 && new int[n * 42] instanceof int[] sch
                 && new int[n * 6] instanceof int[] gmn && new int[n * 6] instanceof int[] gmx
                 && new int[m * 6] instanceof int[] pmn && new int[m * 6] instanceof int[] pmx

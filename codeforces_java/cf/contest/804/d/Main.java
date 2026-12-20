@@ -32,8 +32,8 @@ public class Main {
                         && (ss[off[c] + t] = ss[off[c] + t + 1] + t * rw) >= 0 && (sc[off[c] + t] = rw + sc[off[c] + t + 1]) >= 0))
                 && new HashMap<Long, Double>() instanceof HashMap<Long, Double> memo && new StringBuilder() instanceof StringBuilder sb
                 && IntStream.range(0, q).allMatch(i -> (Integer) cid[o[3 + 2 * m + 2 * i] - 1] instanceof Integer cu && (Integer) cid[o[4 + 2 * m + 2 * i] - 1] instanceof Integer cv
-                        && (cu == cv ? sb.append("-1\n") != null
-                                : (Integer) (cs[cu] < cs[cv] || cs[cu] == cs[cv] && cu < cv ? cu : cv) instanceof Integer A && (Integer) (A == cu ? cv : cu) instanceof Integer B
+                        && (cu - cv == 0 ? sb.append("-1\n") != null
+                                : (Integer) (cs[cu] < cs[cv] || cs[cu] == cs[cv] && cu < cv ? cu : cv) instanceof Integer A && (Integer) (A - cu == 0 ? cv : cu) instanceof Integer B
                                         && (Long) (A * (long) nc[0] + B) instanceof Long key
                                         && (memo.containsKey(key) || memo.put(key, (Integer) Math.max(cd[A], cd[B]) instanceof Integer D
                                                 ? IntStream.range(0, cs[A]).mapToLong(t -> (Long) (sc[off[A] + t] - sc[off[A] + t + 1]) instanceof Long ca && ca > 0

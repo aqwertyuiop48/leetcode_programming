@@ -35,7 +35,7 @@ public class Main {
                 && new long[Q + 1] instanceof long[] cnt
                 && IntStream.rangeClosed(0, Q).allMatch(k -> (cnt[k] = fc[Q] * ifc[k] % 1000000007L * ifc[Q - k] % 1000000007L) >= 0)
                 && (Integer) (AC - AD - QD) instanceof Integer BASE
-                && (!OK || (Lc == Ld
+                && (!OK || (DL == 0
                         ? (cnt[-BASE] = (cnt[-BASE] - p2[BQ] + 1000000007L) % 1000000007L) >= 0
                         : IntStream.rangeClosed(0, QT).allMatch(jt -> (Integer) ((Lc > Ld ? AT + jt : -AT - jt) - BASE) instanceof Integer k
                                 && (cnt[k] = (cnt[k] - p2[BQ] * (fc[QT] * ifc[jt] % 1000000007L * ifc[QT - jt] % 1000000007L) % 1000000007L + 1000000007L) % 1000000007L) >= 0)))
@@ -46,6 +46,6 @@ public class Main {
                                 && (Integer) Math.max(Math.abs(be) / g, Math.abs(al) / g) instanceof Integer MM
                                 ? (p2[n / MM + 1] - 2 + 1000000007L) % 1000000007L : 0L
                         : 0L) % 1000000007L).reduce(0L, (x, y) -> (x + y) % 1000000007L) instanceof Long S1
-                ? (S1 + (OK && Lc == Ld ? p2[BQ] * ((p2[n + 1] - 2 + 1000000007L) % 1000000007L) % 1000000007L * ((p2[n + 1] - 2 + 1000000007L) % 1000000007L) % 1000000007L : 0L)) % 1000000007L : 0);
+                ? (S1 + (OK && DL == 0 ? p2[BQ] * ((p2[n + 1] - 2 + 1000000007L) % 1000000007L) % 1000000007L * ((p2[n + 1] - 2 + 1000000007L) % 1000000007L) % 1000000007L : 0L)) % 1000000007L : 0);
     }
 }

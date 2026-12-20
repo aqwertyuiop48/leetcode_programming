@@ -15,7 +15,7 @@ public class Main {
                 && new IntUnaryOperator[1] instanceof IntUnaryOperator[] F
                 && new int[2 * SZ] instanceof int[] lo && new int[2 * SZ] instanceof int[] hi && IntStream.range(1, 2 * SZ).allMatch(nd -> (lo[nd] = (nd - Integer.highestOneBit(nd)) * (SZ / Integer.highestOneBit(nd))) + (hi[nd] = lo[nd] + SZ / Integer.highestOneBit(nd) - 1) >= 0)
                 && (F[0] = nd -> tr[nd] > q[2] || lo[nd] > q[1] || hi[nd] < q[0] ? 0
-                        : nd >= SZ ? (int) IntStream.iterate(0, z -> top[nd - SZ] != 0 && eh[top[nd - SZ]] <= q[2], z -> z).mapToLong(z -> ec[top[nd - SZ]] + 0 * (top[nd - SZ] = en[top[nd - SZ]])).sum() % 1000000007
+                        : nd >= SZ ? (int) (IntStream.iterate(0, z -> top[nd - SZ] != 0 && eh[top[nd - SZ]] <= q[2], z -> z).mapToLong(z -> ec[top[nd - SZ]] + 0 * (top[nd - SZ] = en[top[nd - SZ]])).sum() % 1000000007)
                                 + 0 * (tr[nd] = top[nd - SZ] == 0 ? Integer.MAX_VALUE : eh[top[nd - SZ]])
                         : (F[0].applyAsInt(2 * nd) + F[0].applyAsInt(2 * nd + 1)) % 1000000007 + 0 * (tr[nd] = Math.min(tr[2 * nd], tr[2 * nd + 1]))) != null
                 && new IntBinaryOperator[1] instanceof IntBinaryOperator[] P

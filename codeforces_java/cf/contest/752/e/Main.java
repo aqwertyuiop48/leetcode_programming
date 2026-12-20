@@ -8,6 +8,6 @@ public class Main {
                 && new long[10000002] instanceof long[] c && new long[1] instanceof long[] r
                 && IntStream.range(0, o[0]).allMatch(i -> ++c[o[2 + i]] > 0)
                 ? IntStream.iterate(10000000, x -> x >= 1, x -> x - 1).filter(x -> (r[0] += c[x] + (2 * x + 1 < 10000002 ? c[2 * x] + c[2 * x + 1] : 0)) >= 0
-                        && (2 * x + 1 >= 10000002 || (c[x] += 2 * c[2 * x] + c[2 * x + 1]) + (c[x + 1] += c[2 * x + 1]) >= 0) && r[0] >= o[1]).findFirst().orElse(-1) : "");
+                        && (2 * x + 1 >= 10000002 || (c[x] += 2 * c[2 * x] + c[2 * x + 1]) + (c[x + 1] += c[2 * x + 1]) >= 0) && r[0] >= o[1]).findFirst().orElse(IntStream.range(0, o[0]).mapToLong(i -> o[2 + i]).sum() >= o[1] ? 1 : -1) : "");
     }
 }

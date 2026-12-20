@@ -15,8 +15,8 @@ public class Main {
                 && IntStream.range(0, n).filter(p -> p == 0 || (ks[p] >> 18) != (ks[p - 1] >> 18)).toArray() instanceof int[] lp
                 && new int[n] instanceof int[] ans && new long[]{0} instanceof long[] fi
                 && IntStream.range(0, lp.length).allMatch(m -> (Long) (ks[lp[m]] >> 18) instanceof Long key && (Long) (key / Tg) instanceof Long cyc && (Long) (key % Tg) instanceof Long idx
-                        && (m == 0 || (ks[lp[m - 1]] >> 18) / Tg != cyc ? (fi[0] = idx) >= 0 : true)
-                        && (ans[(int) (ks[lp[m]] & 262143)] = (int) (m + 1 < lp.length && (ks[lp[m + 1]] >> 18) / Tg == cyc ? (ks[lp[m + 1]] >> 18) - key : Tg - idx + fi[0])) > 0)
+                        && (m == 0 || (ks[lp[m - 1]] >> 18) / Tg - cyc != 0 ? (fi[0] = idx) >= 0 : true)
+                        && (ans[(int) (ks[lp[m]] & 262143)] = (int) (m + 1 < lp.length && (ks[lp[m + 1]] >> 18) / Tg - cyc == 0 ? (ks[lp[m + 1]] >> 18) - key : Tg - idx + fi[0])) > 0)
                 ? Arrays.stream(ans).mapToObj(String::valueOf).collect(Collectors.joining(" ")) : "");
     }
 }

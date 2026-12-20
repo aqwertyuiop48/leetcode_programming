@@ -15,71 +15,67 @@ public class Main {
                 && new int[2 * n] instanceof int[] to1 && new int[2 * n] instanceof int[] w1
                 && IntStream.range(0, n - 1).allMatch(k -> (to1[pt[o[EB + 3 * k]]] = o[EB + 3 * k + 1]) > 0 && (w1[pt[o[EB + 3 * k]]++] = o[EB + 3 * k + 2]) > 0
                         && (to1[pt[o[EB + 3 * k + 1]]] = o[EB + 3 * k]) > 0 && (w1[pt[o[EB + 3 * k + 1]]++] = o[EB + 3 * k + 2]) > 0)
-                && (Integer) (2 * n + 5) instanceof Integer N2 && (Integer) (4 * n + 12) instanceof Integer E2
-                && new int[N2] instanceof int[] head2 && new int[E2] instanceof int[] nxt2 && new int[E2] instanceof int[] to2 && new int[E2] instanceof int[] wt2
-                && new int[16] instanceof int[] h && (h[0] = 1) > 0 && (h[1] = n) > 0
-                && ((IntPredicate) (zz -> (nxt2[++h[0]] = head2[h[2]]) >= 0 && (to2[h[0]] = h[3]) > 0 && (wt2[h[0]] = h[4]) >= 0 && (head2[h[2]] = h[0]) > 0)) instanceof IntPredicate ae
+                && (Integer) (2 * n + 5) instanceof Integer N2
+                && new int[3 * N2] instanceof int[] nb && new int[3 * N2] instanceof int[] ww && new int[3 * N2] instanceof int[] ei && new int[N2] instanceof int[] deg
+                && new int[40] instanceof int[] h && (h[1] = 1) > 0 && new int[n + 1] instanceof int[] nid && new int[N2] instanceof int[] ov && (nid[1] = 1) > 0 && (ov[1] = 1) > 0
+                && ((IntPredicate) (zz -> ++h[0] > 0 && (nb[3 * h[2] + deg[h[2]]] = h[3]) > 0 && (ww[3 * h[2] + deg[h[2]]] = h[4]) >= 0 && (ei[3 * h[2] + deg[h[2]]++] = h[0]) > 0
+                        && (nb[3 * h[3] + deg[h[3]]] = h[2]) > 0 && (ww[3 * h[3] + deg[h[3]]] = h[4]) >= 0 && (ei[3 * h[3] + deg[h[3]]++] = h[0]) > 0)) instanceof IntPredicate ae
                 && new int[n + 1] instanceof int[] qu && new int[n + 1] instanceof int[] pp && (qu[0] = 1) > 0 && (h[5] = 1) > 0
                 && IntStream.range(0, n).allMatch(t -> (Integer) qu[t] instanceof Integer u && (h[6] = 0) == 0
                         && IntStream.range(st1[u], st1[u + 1]).allMatch(e -> to1[e] == pp[u]
                                 || (pp[to1[e]] = u) > 0 && (qu[h[5]++] = to1[e]) > 0
                                 && (h[6] == 0
-                                        ? (h[6] = u) > 0 && (h[2] = u) > 0 && (h[3] = to1[e]) > 0 && (h[4] = w1[e]) > 0 && ae.test(0) && (h[2] = to1[e]) > 0 && (h[3] = u) > 0 && ae.test(0)
-                                        : (h[7] = ++h[1]) > 0 && (h[2] = h[6]) > 0 && (h[3] = h[7]) > 0 && (h[4] = 0) == 0 && ae.test(0) && (h[2] = h[7]) > 0 && (h[3] = h[6]) > 0 && ae.test(0)
-                                                && (h[2] = h[7]) > 0 && (h[3] = to1[e]) > 0 && (h[4] = w1[e]) > 0 && ae.test(0) && (h[2] = to1[e]) > 0 && (h[3] = h[7]) > 0 && ae.test(0)
+                                        ? (h[6] = nid[u]) > 0 && (h[2] = nid[u]) > 0 && (nid[to1[e]] = ++h[1]) > 0 && (ov[h[1]] = to1[e]) > 0 && (h[3] = h[1]) > 0 && (h[4] = w1[e]) > 0 && ae.test(0)
+                                        : (h[7] = ++h[1]) > 0 && (h[2] = h[6]) > 0 && (h[3] = h[7]) > 0 && (h[4] = 0) == 0 && ae.test(0)
+                                                && (h[2] = h[7]) > 0 && (nid[to1[e]] = ++h[1]) > 0 && (ov[h[1]] = to1[e]) > 0 && (h[3] = h[1]) > 0 && (h[4] = w1[e]) > 0 && ae.test(0)
                                                 && (h[6] = h[7]) > 0)))
-                && (Integer) (h[1] + 1) instanceof Integer NN
-                && new int[NN + 1] instanceof int[] cs && IntStream.range(1, NN).allMatch(x -> (cs[x + 1] = cs[x] + (int) IntStream.iterate(head2[x], e -> e > 0, e -> nxt2[e]).count()) >= 0)
-                && new int[E2] instanceof int[] ce && IntStream.range(1, NN).allMatch(x -> (h[8] = cs[x]) >= 0 && IntStream.iterate(head2[x], e -> e > 0, e -> nxt2[e]).allMatch(e -> (ce[h[8]++] = e) > 0))
-                && new int[E2 / 2 + 2] instanceof int[] vis && new int[NN] instanceof int[] siz && new int[NN] instanceof int[] cq && new int[NN] instanceof int[] cpar && new long[NN] instanceof long[] dist
-                && (Integer) (int) Math.min(Integer.MAX_VALUE - 8L, (long) N2 * 30 + 16) instanceof Integer MT
-                && new int[MT] instanceof int[] ls && new int[MT] instanceof int[] rs && new int[MT] instanceof int[] lcnt && new int[MT] instanceof int[] rcnt
-                && new long[MT] instanceof long[] lsum && new long[MT] instanceof long[] rsum
-                && new int[n + 1] instanceof int[] up && new int[n + 1] instanceof int[] root
-                && ((IntPredicate) (op -> (cq[0] = h[9]) > 0 && (cpar[h[9]] = 0) == 0 && (dist[h[9]] = h[10]) >= 0 && (h[11] = 1) > 0 && (h[12] = 0) == 0
-                        && (IntStream.range(0, NN).anyMatch(z -> !(h[12] < h[11] && (Integer) cq[h[12]++] instanceof Integer x
-                                && (x > n || (up[x] != 0 || (up[x] = ++h[13]) > 0 && (root[x] = h[13]) > 0)
-                                        && (Integer) up[x] instanceof Integer cur && (Integer) (++h[13]) instanceof Integer nx
-                                        && (op == 0 ? (ls[cur] = nx) > 0 && (lsum[cur] = dist[x]) >= 0 && (lcnt[cur] = 1) > 0
-                                                : (rs[cur] = nx) > 0 && (rsum[cur] = dist[x]) >= 0 && (rcnt[cur] = 1) > 0)
-                                        && (up[x] = nx) > 0)
-                                && IntStream.range(cs[x], cs[x + 1]).allMatch(k -> to2[ce[k]] == cpar[x] || vis[ce[k] >> 1] == 1
-                                        || (cpar[to2[ce[k]]] = x) > 0 && (dist[to2[ce[k]]] = dist[x] + wt2[ce[k]]) >= 0 && (cq[h[11]++] = to2[ce[k]]) > 0))) || true))) instanceof IntPredicate trie
-                && new int[2 * NN + 4] instanceof int[] stk && (stk[0] = 1) > 0 && (h[14] = 1) > 0
-                && (IntStream.range(0, 4 * NN + 8).anyMatch(z -> !(h[14] > 0 && (Integer) stk[--h[14]] instanceof Integer u
-                        && (cq[0] = u) > 0 && (cpar[u] = 0) == 0 && (h[11] = 1) > 0 && (h[12] = 0) == 0
-                        && (IntStream.range(0, NN).anyMatch(y -> !(h[12] < h[11] && (Integer) cq[h[12]++] instanceof Integer x && (siz[x] = 1) > 0
-                                && IntStream.range(cs[x], cs[x + 1]).allMatch(k -> to2[ce[k]] == cpar[x] || vis[ce[k] >> 1] == 1
-                                        || (cpar[to2[ce[k]]] = x) > 0 && (cq[h[11]++] = to2[ce[k]]) > 0))) || true)
-                        && IntStream.range(1, h[11]).allMatch(t -> (siz[cpar[cq[h[11] - t]]] += siz[cq[h[11] - t]]) > 0)
-                        && (Integer) h[11] instanceof Integer total
-                        && new int[]{u, 0, total, 0, 0, 0} instanceof int[] cw
-                        && (IntStream.range(0, NN).anyMatch(y -> !(cw[0] > 0 && (cw[4] = 0) == 0 && (cw[5] = 0) == 0
-                                && IntStream.range(cs[cw[0]], cs[cw[0] + 1]).allMatch(k -> to2[ce[k]] == cw[1] || vis[ce[k] >> 1] == 1
-                                        || Math.max(total - siz[to2[ce[k]]], siz[to2[ce[k]]]) >= cw[2]
-                                        || (cw[3] = ce[k]) > 0 && (cw[2] = Math.max(total - siz[to2[ce[k]]], siz[to2[ce[k]]])) >= 0 && (cw[5] = cw[0]) > 0 && (cw[4] = to2[ce[k]]) > 0)
-                                && (cw[1] = cw[5]) >= 0 && (cw[0] = cw[4]) >= 0)) || true)
-                        && (cw[3] == 0 || (vis[cw[3] >> 1] = 1) > 0
-                                && (h[9] = to2[cw[3]]) > 0 && (h[10] = 0) == 0 && trie.test(0)
-                                && (h[9] = to2[cw[3] ^ 1]) > 0 && (h[10] = wt2[cw[3]]) >= 0 && trie.test(1)
-                                && (stk[h[14]++] = to2[cw[3]]) > 0 && (stk[h[14]++] = to2[cw[3] ^ 1]) > 0))) || true)
+                && (Integer) (h[1] + 2) instanceof Integer NN
+                && new int[NN] instanceof int[] vis && new int[NN] instanceof int[] siz && new int[NN] instanceof int[] cq && new int[NN] instanceof int[] cpar
+                && new int[NN] instanceof int[] pe && new int[NN] instanceof int[] pw && new long[NN] instanceof long[] dist
+                && new int[NN] instanceof int[] up && new int[n + 1] instanceof int[] root
+                && (h[21] = 0) == 0 && (h[22] = EB + 3 * (n - 1)) > 0
+                && IntStream.range(0, q).allMatch(t -> o[h[22]] == 1 ? (h[22] += 4) > 0 : (h[22] += 2) > 0 && ++h[21] > 0)
+                && new int[1][] instanceof int[][] G && new long[1][] instanceof long[][] GL
+                && (G[0] = new int[3 * (n * 20 + (n + h[21]) * 24 + 64)]) != null && (GL[0] = new long[n * 20 + (n + h[21]) * 24 + 64]) != null
+                && ((IntPredicate) (nd -> (G[0] = Arrays.copyOf(G[0], 3 * nd)) != null && (GL[0] = Arrays.copyOf(GL[0], nd)) != null)) instanceof IntPredicate grow
+                && IntStream.rangeClosed(1, n).allMatch(v -> (root[v] = ++h[13]) > 0 && (up[nid[v]] = root[v]) > 0)
+                && ((IntPredicate) (s -> nb[s] > 0 && nb[s] != cpar[h[18]] && vis[ei[s]] == 0 && (cpar[nb[s]] = h[18]) > 0 && (dist[nb[s]] = dist[h[18]] + ww[s]) >= 0
+                        && (pe[nb[s]] = ei[s]) > 0 && (pw[nb[s]] = ww[s]) >= 0 && (siz[nb[s]] = 1) > 0 && (cq[h[10]++] = nb[s]) > 0 || true)) instanceof IntPredicate rl
+                && (h[8] = 1) > 0 && new int[256] instanceof int[] skR && new int[256] instanceof int[] skB && new int[256] instanceof int[] skD && new int[256] instanceof int[] skL
+                && (skR[0] = 1) > 0 && (skB[0] = -1) < 0 && (skD[0] = 0) == 0 && (skL[0] = 0) == 0
+                && (IntStream.range(0, 2 * NN + 8).anyMatch(z -> !(h[8] > 0 && (Integer) skR[--h[8]] instanceof Integer r && (Integer) skB[h[8]] instanceof Integer bt
+                        && (Integer) skL[h[8]] instanceof Integer lv && (h[19] = Math.max(h[19], lv)) >= 0
+                        && (cq[0] = r) > 0 && (cpar[r] = 0) == 0 && (siz[r] = 1) > 0 && (dist[r] = skD[h[8]]) >= 0 && (h[9] = 0) == 0 && (h[10] = 1) > 0
+                        && IntStream.range(0, NN).anyMatch(zz -> !(h[9] < h[10] && (Integer) cq[h[9]++] instanceof Integer x && (h[18] = x) > 0
+                                && rl.test(3 * x) && rl.test(3 * x + 1) && rl.test(3 * x + 2))) | true
+                        && (Integer) h[10] instanceof Integer tl
+                        && (bt < 0 || h[13] + tl + 8 <= GL[0].length || grow.test((int) Math.max(h[13] + tl + 8, GL[0].length * 1.3)))
+                        && (h[15] = Integer.MAX_VALUE) > 0
+                        && IntStream.range(0, tl).allMatch(t -> (Integer) cq[tl - 1 - t] instanceof Integer x
+                                && (t == tl - 1 || (siz[cpar[x]] += siz[x]) > 0 && (Math.max(siz[x], tl - siz[x]) >= h[15] || (h[15] = Math.max(siz[x], tl - siz[x])) > 0 && (h[16] = x) > 0))
+                                && (ov[x] == 0 || bt < 0 || (++h[13]) > 0 && (G[0][3 * h[13] + 2] = 1) > 0 && (GL[0][h[13]] = dist[x]) >= 0
+                                        && (bt == 0 ? (G[0][3 * up[x]] = h[13]) > 0 : (G[0][3 * up[x] + 1] = h[13]) > 0) && (up[x] = h[13]) > 0))
+                        && (tl < 2 || (Integer) h[16] instanceof Integer bx && (Integer) cpar[bx] instanceof Integer p && (vis[pe[bx]] = 1) > 0
+                                && (skR[h[8]] = bx) > 0 && (skB[h[8]] = 0) == 0 && (skD[h[8]] = 0) == 0 && (skL[h[8]++] = lv + 1) > 0
+                                && (skR[h[8]] = p) > 0 && (skB[h[8]] = 1) > 0 && (skD[h[8]] = pw[bx]) >= 0 && (skL[h[8]++] = lv + 1) > 0))) || true)
+                && (h[13] + (n + h[21]) * (h[19] + 1) + 16 <= GL[0].length || grow.test(h[13] + (n + h[21]) * (h[19] + 1) + 16))
+                && G[0] instanceof int[] nd && GL[0] instanceof long[] sm
                 && new int[4] instanceof int[] A
                 && ((IntPredicate) (zz -> A[0] == 0 || A[1] == 0 ? (A[3] = A[0] + A[1]) >= 0
                         : (A[3] = ++h[13]) > 0 && (A[2] = A[3]) > 0
-                        && (IntStream.range(0, 200).anyMatch(z -> !((ls[A[2]] = ls[A[0]]) >= 0 && (rs[A[2]] = rs[A[0]]) >= 0
-                                && (lcnt[A[2]] = lcnt[A[0]] + lcnt[A[1]]) >= 0 && (rcnt[A[2]] = rcnt[A[0]] + rcnt[A[1]]) >= 0
-                                && (lsum[A[2]] = lsum[A[0]] + lsum[A[1]]) >= 0 && (rsum[A[2]] = rsum[A[0]] + rsum[A[1]]) >= 0
-                                && (ls[A[1]] > 0
-                                        ? ls[A[0]] == 0 ? (ls[A[2]] = ls[A[1]]) < 0 : (ls[A[2]] = ++h[13]) > 0 && (A[0] = ls[A[0]]) > 0 && (A[1] = ls[A[1]]) > 0 && (A[2] = ls[A[2]]) > 0
-                                        : rs[A[1]] > 0 && (rs[A[0]] == 0 ? (rs[A[2]] = rs[A[1]]) < 0 : (rs[A[2]] = ++h[13]) > 0 && (A[0] = rs[A[0]]) > 0 && (A[1] = rs[A[1]]) > 0 && (A[2] = rs[A[2]]) > 0)))) || true))) instanceof IntPredicate add
+                        && (IntStream.range(0, 64).anyMatch(z -> !((nd[3 * A[2]] = nd[3 * A[0]]) >= 0 && (nd[3 * A[2] + 1] = nd[3 * A[0] + 1]) >= 0
+                                && (nd[3 * A[2] + 2] = nd[3 * A[0] + 2] + nd[3 * A[1] + 2]) >= 0 && (sm[A[2]] = sm[A[0]] + sm[A[1]]) >= 0
+                                && (nd[3 * A[1]] > 0
+                                        ? nd[3 * A[0]] == 0 ? (nd[3 * A[2]] = nd[3 * A[1]]) < 0 : (nd[3 * A[2]] = ++h[13]) > 0 && (A[0] = nd[3 * A[0]]) > 0 && (A[1] = nd[3 * A[1]]) > 0 && (A[2] = nd[3 * A[2]]) > 0
+                                        : nd[3 * A[1] + 1] > 0 && (nd[3 * A[0] + 1] == 0 ? (nd[3 * A[2] + 1] = nd[3 * A[1] + 1]) < 0 : (nd[3 * A[2] + 1] = ++h[13]) > 0 && (A[0] = nd[3 * A[0] + 1]) > 0 && (A[1] = nd[3 * A[1] + 1]) > 0 && (A[2] = nd[3 * A[2] + 1]) > 0)))) || true))) instanceof IntPredicate add
                 && new int[n + 1] instanceof int[] pre
                 && IntStream.rangeClosed(1, n).allMatch(i -> (A[0] = pre[i - 1]) >= 0 && (A[1] = root[arr[i]]) >= 0 && add.test(0) && (pre[i] = A[3]) >= 0)
                 && new long[3] instanceof long[] L && new int[4] instanceof int[] Q
                 && ((IntPredicate) (zz -> (L[1] = 0) == 0
-                        && (IntStream.range(0, 200).anyMatch(z -> !(ls[Q[2]] != 0 || rs[Q[2]] != 0)
-                                || !(ls[Q[2]] > 0
-                                        ? (L[1] += rsum[Q[1]] - rsum[Q[0]] + lsum[Q[2]] * (rcnt[Q[1]] - rcnt[Q[0]])) > Long.MIN_VALUE && (Q[0] = ls[Q[0]]) >= 0 && (Q[1] = ls[Q[1]]) >= 0 && (Q[2] = ls[Q[2]]) >= 0
-                                        : (L[1] += lsum[Q[1]] - lsum[Q[0]] + rsum[Q[2]] * (lcnt[Q[1]] - lcnt[Q[0]])) > Long.MIN_VALUE && (Q[0] = rs[Q[0]]) >= 0 && (Q[1] = rs[Q[1]]) >= 0 && (Q[2] = rs[Q[2]]) >= 0)) || true))) instanceof IntPredicate qry
+                        && (IntStream.range(0, 64).anyMatch(z -> !((nd[3 * Q[2]] != 0 || nd[3 * Q[2] + 1] != 0)
+                                && (nd[3 * Q[2]] > 0
+                                        ? (L[1] += sm[nd[3 * Q[1] + 1]] - sm[nd[3 * Q[0] + 1]] + sm[nd[3 * Q[2]]] * (nd[3 * nd[3 * Q[1] + 1] + 2] - nd[3 * nd[3 * Q[0] + 1] + 2])) > Long.MIN_VALUE && (Q[0] = nd[3 * Q[0]]) >= 0 && (Q[1] = nd[3 * Q[1]]) >= 0 && (Q[2] = nd[3 * Q[2]]) >= 0
+                                        : (L[1] += sm[nd[3 * Q[1]]] - sm[nd[3 * Q[0]]] + sm[nd[3 * Q[2] + 1]] * (nd[3 * nd[3 * Q[1]] + 2] - nd[3 * nd[3 * Q[0]] + 2])) > Long.MIN_VALUE && (Q[0] = nd[3 * Q[0] + 1]) >= 0 && (Q[1] = nd[3 * Q[1] + 1]) >= 0 && (Q[2] = nd[3 * Q[2] + 1]) >= 0))) || true))) instanceof IntPredicate qry
                 && new StringBuilder() instanceof StringBuilder sb && (h[15] = EB + 3 * (n - 1)) > 0
                 && IntStream.range(0, q).allMatch(t -> o[h[15]] == 1
                         ? (Integer) (int) (o[h[15] + 1] ^ L[0]) instanceof Integer qx && (Integer) (int) (o[h[15] + 2] ^ L[0]) instanceof Integer y && (Integer) (int) (o[h[15] + 3] ^ L[0]) instanceof Integer zq

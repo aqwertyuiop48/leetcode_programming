@@ -10,7 +10,7 @@ public class Main {
                 && new int[20005] instanceof int[] s && new int[]{0, 0} instanceof int[] cnt && new int[200005] instanceof int[] stk
                 && (Integer) (-100000000 + Q[0].applyAsInt(-100000000, -100000000)) instanceof Integer lo
                 && (Integer) (100000000 - Q[0].applyAsInt(100000000, 100000000)) instanceof Integer hi
-                && (s[cnt[0]++] = lo) <= 100000000 && (lo == hi || (s[cnt[0]++] = hi) <= 100000000)
+                && (s[cnt[0]++] = lo) <= 100000000 && (lo - hi == 0 || (s[cnt[0]++] = hi) <= 100000000)
                 && (stk[cnt[1]++] = lo) <= 100000000 && (stk[cnt[1]++] = hi) <= 100000000
                 && IntStream.iterate(0, z -> cnt[1] > 0, z -> z).allMatch(z -> (Integer) stk[--cnt[1]] instanceof Integer r && (Integer) stk[--cnt[1]] instanceof Integer l
                         && (r - l <= 1 || (Integer) (int) Math.floorDiv(l + (long) r, 2L) instanceof Integer m && (Integer) Q[0].applyAsInt(m, m) instanceof Integer d

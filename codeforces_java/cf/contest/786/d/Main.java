@@ -26,6 +26,8 @@ public class Main {
                                 || (sN[h[0]] = to[e]) > 0 && (sPN[h[0]] = x) > 0 && (sPP[h[0]] = k) >= 0 && (sC[h[0]++] = da[e]) > 0))
                 && new int[15 * n] instanceof int[] upT && IntStream.range(0, n).allMatch(v -> (upT[v] = Math.max(parK[v], 0)) >= 0)
                 && IntStream.range(1, 15).allMatch(k -> IntStream.range(0, n).allMatch(v -> (upT[k * n + v] = upT[(k - 1) * n + upT[(k - 1) * n + v]]) >= 0))
+                && new int[2] instanceof int[] sk && new int[n] instanceof int[] sz && IntStream.range(0, n).allMatch(v -> (sz[v] = 1) > 0)
+                && IntStream.range(0, n - 1).allMatch(i -> (sz[parK[n - 1 - i]] += sz[n - 1 - i]) > 0)
                 && new int[n] instanceof int[] F && new int[n] instanceof int[] dk && new int[n] instanceof int[] mk && new int[n + 3] instanceof int[] s && new int[m] instanceof int[] ans
                 && IntStream.range(0, m).allMatch(j -> (h[2] = pos[o[QB + 2 * j]]) >= 0 && (h[3] = pos[o[QB + 2 * j + 1]]) >= 0
                         && (Integer) (dep[h[2]] - dep[h[3]]) instanceof Integer df
@@ -40,13 +42,19 @@ public class Main {
                         && (s[L + 1] = 0) == 0 && (h[6] = L) >= 0
                         && (F[a] = 0) == 0 && (dk[a] = 0) == 0 && (mk[a] = j + 1) > 0 && (h[4] = a) >= 0 && (h[7] = 0) == 0
                         && (h[1] = dep[a] - dl) >= 0
-                        && LongStream.range(0, dep[a]).allMatch(z -> (h[5] = parK[h[4]]) >= 0
+                        && (LongStream.range(0, dep[a]).anyMatch(z -> !((h[5] = parK[h[4]]) >= 0
                                 && (dk[h[5]] = dk[h[4]] + 1) > 0 && (dk[h[5]] > h[1] || (s[dk[h[5]]] = chK[h[4]]) > 0)
                                 && (F[h[5]] = F[h[4]] != 0 ? F[h[4]] : chK[h[4]] < s[dk[h[5]]] ? 1 : chK[h[4]] > s[dk[h[5]]] ? -1 : 0) > -2
                                 && (mk[h[5]] = j + 1) > 0
-                                && (F[h[5]] != 1 && (F[h[5]] != 0 || dk[h[5]] >= h[6]) || ++h[7] > 0) && (h[4] = h[5]) >= 0)
-                        && (ans[j] = h[7] + (int) LongStream.range(1, n).filter(kk -> mk[(int) kk] != j + 1 && (dk[(int) kk] = dk[parK[(int) kk]] + 1) > 0
-                                && ((F[(int) kk] = F[parK[(int) kk]] != 0 ? F[parK[(int) kk]] : chK[(int) kk] < s[dk[(int) kk]] ? 1 : chK[(int) kk] > s[dk[(int) kk]] ? -1 : 0) == 1 || F[(int) kk] == 0 && dk[(int) kk] < h[6])).count()) >= 0)
+                                && (F[h[5]] != 1 && (F[h[5]] != 0 || dk[h[5]] >= h[6]) || ++h[7] > 0) && (h[4] = h[5]) >= 0
+                                && !(F[h[5]] == -1 || F[h[5]] == 0 && dk[h[5]] >= h[6]))) || true)
+                        && LongStream.range(0, dep[h[4]]).allMatch(z -> (h[4] = parK[h[4]]) >= 0 && (mk[h[4]] = j + 1) > 0 && (F[h[4]] = -1) < 0)
+                        && (sk[0] = 0) == 0 && (sk[1] = 0) == 0
+                        && LongStream.range(1, n).filter(kk -> kk >= sk[0] && mk[(int) kk] != j + 1 && (dk[(int) kk] = dk[parK[(int) kk]] + 1) > 0
+                                && (F[(int) kk] = F[parK[(int) kk]] != 0 ? F[parK[(int) kk]] : chK[(int) kk] < s[dk[(int) kk]] ? 1 : chK[(int) kk] > s[dk[(int) kk]] ? -1 : 0) > -2
+                                && (F[(int) kk] == 1 ? (sk[1] += sz[(int) kk]) < 0 || (sk[0] = (int) kk + sz[(int) kk]) < 0
+                                        : F[(int) kk] == 0 && dk[(int) kk] < h[6] ? ++sk[1] < 0 : (sk[0] = (int) kk + sz[(int) kk]) < 0)).count() >= 0
+                        && (ans[j] = h[7] + sk[1]) >= 0)
                 && new StringBuilder() instanceof StringBuilder sb
                 && IntStream.range(0, m).allMatch(j -> sb.append(ans[j]).append('\n') != null)
                 ? sb.toString() : "");

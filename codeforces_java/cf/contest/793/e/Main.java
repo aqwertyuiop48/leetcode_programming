@@ -9,15 +9,19 @@ public class Main {
                 && (Integer) o[3] instanceof Integer c && (Integer) o[4] instanceof Integer d
                 && new int[n + 1] instanceof int[] top && new int[n + 1] instanceof int[] ch && new int[n + 1] instanceof int[] lf && new int[]{0} instanceof int[] tot
                 && IntStream.rangeClosed(2, n).allMatch(i -> ++ch[o[3 + i]] > 0 && (top[i] = o[3 + i] == 1 ? i : top[o[3 + i]]) > 0)
-                && IntStream.rangeClosed(2, n).filter(i -> ch[i] == 0).allMatch(i -> ++lf[top[i]] > 0 && ++tot[0] > 0)
-                && (Integer) (tot[0] / 2) instanceof Integer half
-                && new boolean[half + 1] instanceof boolean[] poss && (poss[0] = true)
-                && (tot[0] % 2 == 1 || IntStream.rangeClosed(2, n)
-                        .filter(i -> o[3 + i] == 1 && i != top[a] && i != top[b] && i != top[c] && i != top[d] && lf[i] > 0)
-                        .allMatch(i -> IntStream.rangeClosed(0, half).map(t -> half - t)
-                                .allMatch(j -> j < lf[i] || !poss[j - lf[i]] || (poss[j] = true))))
-                && (Integer) (half - lf[top[a]] - lf[top[c]]) instanceof Integer t1
-                && (Integer) (half - lf[top[a]] - lf[top[d]]) instanceof Integer t2
-                ? (tot[0] % 2 == 0 && (t1 >= 0 && poss[t1] || t2 >= 0 && poss[t2]) ? "YES" : "NO") : "");
+                && new int[n + 1] instanceof int[] cl && new boolean[n + 1] instanceof boolean[] on1 && new boolean[n + 1] instanceof boolean[] on2
+                && (on1[a] = on1[b] = on2[c] = on2[d] = true)
+                && IntStream.range(0, n - 1).map(t -> n - t).allMatch(i -> (ch[i] != 0 || (cl[i] = 1) > 0) && (cl[o[3 + i]] += cl[i]) > 0
+                        && (!on1[i] || (on1[o[3 + i]] = true)) && (!on2[i] || (on2[o[3 + i]] = true)))
+                && (Integer) (cl[1] / 2) instanceof Integer half
+                && new boolean[half + 1] instanceof boolean[] r1 && new boolean[half + 1] instanceof boolean[] r2 && (r1[0] = r2[0] = true)
+                && (cl[1] % 2 == 1 || IntStream.rangeClosed(2, n).filter(u -> o[3 + u] == 1 ? u != top[a] && u != top[b] && u != top[c] && u != top[d] : on1[o[3 + u]] && !on1[u])
+                        .allMatch(u -> IntStream.rangeClosed(0, half).map(t -> half - t).allMatch(j -> j < cl[u] || !r1[j - cl[u]] || (r1[j] = true))))
+                && (cl[1] % 2 == 1 || IntStream.rangeClosed(2, n).filter(u -> o[3 + u] == 1 ? u != top[a] && u != top[b] && u != top[c] && u != top[d] : on2[o[3 + u]] && !on2[u])
+                        .allMatch(u -> IntStream.rangeClosed(0, half).map(t -> half - t).allMatch(j -> j < cl[u] || !r2[j - cl[u]] || (r2[j] = true))))
+                && (Integer) (half - 1 - cl[top[c]]) instanceof Integer t1
+                && (Integer) (half - 1 - cl[top[d]]) instanceof Integer t2
+                && (Integer) (half - 1 - cl[top[b]]) instanceof Integer t3
+                ? (cl[1] % 2 == 0 && (t1 >= 0 && r1[t1] || t2 >= 0 && r1[t2]) && t3 >= 0 && r2[t3] ? "YES" : "NO") : "");
     }
 }

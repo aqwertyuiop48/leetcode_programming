@@ -13,7 +13,7 @@ public class Main {
                 && IntStream.rangeClosed(0, n).allMatch(i -> (head[i] = -1) < 0 & (sz[i] = 1) > 0)
                 && ((IntUnaryOperator) x -> par[IntStream.iterate(x, y -> par[y] != y, y -> par[y]).reduce(x, (a, b) -> b)]) instanceof IntUnaryOperator find
                 && Arrays.stream(keys).allMatch(key -> (Integer) (int) (key & 1048575) instanceof Integer i && (Integer) find.applyAsInt(U[i]) instanceof Integer ru && (Integer) find.applyAsInt(V[i]) instanceof Integer rv
-                        && (ru == rv || ((par[sz[ru] < sz[rv] ? ru : rv] = sz[ru] < sz[rv] ? rv : ru) > 0 & (sz[sz[ru] < sz[rv] ? rv : ru] += sz[sz[ru] < sz[rv] ? ru : rv]) > 0 & (inT[i] = 1) > 0
+                        && (ru - rv == 0 || ((par[sz[ru] < sz[rv] ? ru : rv] = sz[ru] < sz[rv] ? rv : ru) > 0 & (sz[sz[ru] < sz[rv] ? rv : ru] += sz[sz[ru] < sz[rv] ? ru : rv]) > 0 & (inT[i] = 1) > 0
                         & (to[ec[0]] = V[i]) >= 0 & (ew[ec[0]] = Wt[i]) >= 0 & (nxt[ec[0]] = head[U[i]]) > -2 & (head[U[i]] = ec[0]++) >= 0
                         & (to[ec[0]] = U[i]) >= 0 & (ew[ec[0]] = Wt[i]) >= 0 & (nxt[ec[0]] = head[V[i]]) > -2 & (head[V[i]] = ec[0]++) >= 0)))
                 && new int[n + 1] instanceof int[] dep && new int[n + 1] instanceof int[] q && new int[]{1} instanceof int[] tail && (q[1] = 1) > 0 && (q[0] = 1) > 0 && new int[18][n + 1] instanceof int[][] up && new int[18][n + 1] instanceof int[][] mx

@@ -20,7 +20,7 @@ public class Main {
                                 && ++c[lf - SZ] > 0
                                 && (o[1 + k] > st[1] || ++st[2] > 0)
                                 && (q[0] = lf) > 0 && (q[1] = 2 * SZ) > 0
-                                && IntStream.range(1, 21).allMatch(i ->
+                                && IntStream.range(1, 22).allMatch(i ->
                                         (q[0] >= q[1] || (((q[0] & 1) == 0 || (mn[q[0]] -= 1) > Integer.MIN_VALUE && (q[0] >= SZ || (ad[q[0]] -= 1) > Integer.MIN_VALUE) && ++q[0] > 0)
                                                 && (q[0] >>= 1) >= 0 && (q[1] >>= 1) >= 0))
                                                 && (mn[lf >> i] = Math.min(mn[2 * (lf >> i)], mn[2 * (lf >> i) + 1]) + ad[lf >> i]) > Integer.MIN_VALUE)

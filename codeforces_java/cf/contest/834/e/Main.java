@@ -7,7 +7,7 @@ public class Main {
         System.out.println(new Scanner(System.in) instanceof Scanner sc && (Long) sc.nextLong() instanceof Long L && sc.next() instanceof String rs && (Integer) rs.length() instanceof Integer D
                 && String.format("%0" + D + "d", L) instanceof String ls
                 && (Integer) IntStream.range(0, D).filter(i -> ls.charAt(i) != rs.charAt(i)).findFirst().orElse(D) instanceof Integer P
-                ? P == D ? (Object) 1 : (Integer) (D - P) instanceof Integer Dp && (Integer) (ls.charAt(P) - '0') instanceof Integer a && (Integer) (rs.charAt(P) - '0') instanceof Integer b
+                ? P - D == 0 ? (Object) 1 : (Integer) (D - P) instanceof Integer Dp && (Integer) (ls.charAt(P) - '0') instanceof Integer a && (Integer) (rs.charAt(P) - '0') instanceof Integer b
                 && (Integer) (10 - (b - a - 1)) instanceof Integer K && IntStream.range(0, 10).filter(d -> d <= a || d >= b).toArray() instanceof int[] ad
                 && (Integer) a instanceof Integer ia && (Integer) (a + 1) instanceof Integer ib
                 && IntStream.range(0, Dp).map(t -> ls.charAt(P + t) - '0').toArray() instanceof int[] Lp && IntStream.range(0, Dp).map(t -> rs.charAt(P + t) - '0').toArray() instanceof int[] Rp

@@ -1,19 +1,13 @@
-
-
 import java.util.*;
-import java.util.function.*;
 import java.util.stream.*;
 
 public class Main {
     public static void main(String[] args) throws Exception {
-        System.out.println(System.in.readAllBytes() instanceof byte[] raw && new int[1000003] instanceof int[] tok && new long[]{0, 0, 0} instanceof long[] z
-            && IntStream.range(0, raw.length + 1).filter(p -> p < raw.length && raw[p] >= 48 ? (z[0] = z[0] * 10 + raw[p] - 48) >= 0 && (z[1] = 1) > 0
-                : z[1] == 1 && (tok[(int) z[2]++] = (int) z[0]) >= 0 && (z[0] = 0) == 0 && (z[1] = 0) == 0).count() >= 0
-            && (Integer) tok[0] instanceof Integer n && (Integer) tok[1] instanceof Integer k
-            && ((LongPredicate) x -> Arrays.stream(tok, 2, 2 + n).mapToLong(v -> v < x ? 0 : (1L << (31 - Integer.numberOfLeadingZeros(v / (int) x)))
-                + ((v >> (31 - Integer.numberOfLeadingZeros(v / (int) x))) == 2 * x - 1 ? v & ((1 << (31 - Integer.numberOfLeadingZeros(v / (int) x))) - 1) : 0)).sum() >= k) instanceof LongPredicate f
-            && new long[]{1, Arrays.stream(tok, 2, 2 + n).max().getAsInt()} instanceof long[] st
-            && IntStream.range(0, 25).filter(i -> st[0] < st[1] && (f.test((st[0] + st[1] + 1) / 2) ? (st[0] = (st[0] + st[1] + 1) / 2) > 0 : (st[1] = (st[0] + st[1] + 1) / 2 - 1) > 0)).count() >= 0
-            ? (f.test(1) ? st[0] : -1) : "");
+        System.out.println(System.in.readAllBytes() instanceof byte[] raw && new int[raw.length / 2 + 2] instanceof int[] o && new int[4] instanceof int[] st
+                && IntStream.rangeClosed(0, raw.length).map(i -> i < raw.length ? raw[i] : 32).filter(x -> x >= 48 ? ((st[1] = st[1] * 10 + x - 48) | (st[2] = 1)) < 0 : x == 45 ? (st[3] = 1) < 0 : st[2] == 1 && ((o[st[0]++] = st[3] == 1 ? -st[1] : st[1]) | (st[1] = 0) | (st[2] = 0) | (st[3] = 0)) < 0).count() >= 0
+                && new long[10000002] instanceof long[] c && new long[1] instanceof long[] r
+                && IntStream.range(0, o[0]).allMatch(i -> ++c[o[2 + i]] > 0)
+                ? IntStream.iterate(10000000, x -> x >= 1, x -> x - 1).filter(x -> (r[0] += c[x] + (2 * x + 1 < 10000002 ? c[2 * x] + c[2 * x + 1] : 0)) >= 0
+                        && (2 * x + 1 >= 10000002 || (c[x] += 2 * c[2 * x] + c[2 * x + 1]) + (c[x + 1] += c[2 * x + 1]) >= 0) && r[0] >= o[1]).findFirst().orElse(IntStream.range(0, o[0]).mapToLong(i -> o[2 + i]).sum() >= o[1] ? 1 : -1) : "");
     }
 }

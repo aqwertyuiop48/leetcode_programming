@@ -56,7 +56,7 @@ public class Main {
                                         && new double[K] instanceof double[] qx && new double[K] instanceof double[] qy
                                         && IntStream.range(0, K).allMatch(i -> (s[8] = dq[s[3] + i]) >= 0 && (s[9] = dq[s[3] + (i + 1) % K]) >= 0 && it.test(0)
                                                 && (qx[i] = g[0]) > -1e300 && (qy[i] = g[1]) > -1e300)
-                                        && sb.append(String.format(Locale.ROOT, "%.6f", K < 3 ? 0.0 : Math.abs(IntStream.range(0, K).mapToDouble(i -> qx[i] * qy[(i + 1) % K] - qx[(i + 1) % K] * qy[i]).sum()) / 2)).append('\n') != null))
+                                        && sb.append(String.format(Locale.ROOT, "%.6f", K < 3 ? 0.0 : Math.abs(IntStream.range(0, K).mapToDouble(i -> (qx[i] - qx[0]) * (qy[(i + 1) % K] - qy[0]) - (qx[(i + 1) % K] - qx[0]) * (qy[i] - qy[0])).sum()) / 2)).append('\n') != null))
                 ? sb.toString() : "");
     }
 }
