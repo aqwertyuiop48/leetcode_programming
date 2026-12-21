@@ -20,10 +20,21 @@ public class Main {
                 && IntStream.rangeClosed(1, n).allMatch(v -> (sz[v] = 1) > 0)
                 && IntStream.range(1, n).map(t -> n - t).allMatch(t -> (Integer) ord[t] instanceof Integer v && (sz[par[v]] += sz[v]) > 0 && (mx[par[v]] = Math.max(mx[par[v]], sz[v])) >= 0)
                 && (Integer) IntStream.rangeClosed(1, n).filter(v -> Math.max(mx[v], n - sz[v]) * 2 <= n).findFirst().getAsInt() instanceof Integer root
-                && bfs.test(root) && new int[n + 1] instanceof int[] cp && IntStream.rangeClosed(1, n).allMatch(v -> (cp[v] = par[v]) >= 0)
-                && new int[3 * n + 3] instanceof int[] res && new int[1] instanceof int[] rc
-                && IntStream.range(1, n).allMatch(t -> (Integer) ord[t] instanceof Integer u && (cp[u] == root || (res[3 * rc[0]] = root) > 0 && (res[3 * rc[0] + 1] = cp[u]) > 0 && (res[3 * rc[0]++ + 2] = u) > 0
-                        && IntStream.range(st[u], st[u + 1]).allMatch(e -> adj[e] == par[u] || (cp[adj[e]] = root) > 0)))
+                && bfs.test(root) && new int[n + 1] instanceof int[] sz2 && new int[n + 1] instanceof int[] top && new int[n + 1] instanceof int[] zz && new int[n + 1] instanceof int[] rt
+                && IntStream.rangeClosed(1, n).allMatch(v -> (sz2[v] = 1) > 0)
+                && IntStream.range(1, n).map(t -> n - t).allMatch(t -> (Integer) ord[t] instanceof Integer v && (sz2[par[v]] += sz2[v]) > 0)
+                && ((IntPredicate) v -> v == root || par[v] == root && 2 * sz2[v] == n) instanceof IntPredicate cen
+                && IntStream.range(1, n).allMatch(t -> (Integer) ord[t] instanceof Integer v && (Integer) par[v] instanceof Integer p
+                        && (top[v] = cen.test(v) ? 0 : cen.test(p) ? v : top[p]) >= 0 && (zz[v] = cen.test(v) ? 0 : cen.test(p) ? p : zz[p]) >= 0)
+                && new int[6 * n + 12] instanceof int[] res && new int[1] instanceof int[] rc
+                && IntStream.range(1, n).map(t -> n - t).allMatch(t -> (Integer) ord[t] instanceof Integer v && (Integer) top[v] instanceof Integer a
+                        && (a == 0 || v - a == 0 || par[v] - a == 0
+                        || (Integer) (rt[a] == 0 ? a : rt[a]) instanceof Integer r
+                        && (res[3 * rc[0]] = zz[v]) > 0 && (res[3 * rc[0] + 1] = r) > 0 && (res[3 * rc[0]++ + 2] = v) > 0
+                        && (res[3 * rc[0]] = v) > 0 && (res[3 * rc[0] + 1] = par[v]) > 0 && (res[3 * rc[0]++ + 2] = a) > 0
+                        && (rt[a] = v) > 0))
+                && IntStream.range(1, n).allMatch(t -> (Integer) ord[t] instanceof Integer v
+                        && (top[v] != v || rt[v] == 0 || (res[3 * rc[0]] = zz[v]) > 0 && (res[3 * rc[0] + 1] = rt[v]) > 0 && (res[3 * rc[0]++ + 2] = v) > 0))
                 ? rc[0] + (rc[0] == 0 ? "" : "\n" + IntStream.range(0, rc[0]).mapToObj(i -> res[3 * i] + " " + res[3 * i + 1] + " " + res[3 * i + 2]).collect(Collectors.joining("\n"))) : "");
     }
 }

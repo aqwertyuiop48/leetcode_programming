@@ -8,7 +8,7 @@ public class Main {
                 && IntStream.rangeClosed(0, raw.length).map(i -> i < raw.length ? raw[i] : 32).filter(x -> x >= 48 ? ((ps[1] = ps[1] * 10 + x - 48) | (ps[2] = 1)) < 0 : x == 45 ? (ps[3] = 1) < 0 : ps[2] == 1 && ((o[ps[0]++] = ps[3] == 1 ? -ps[1] : ps[1]) | (ps[1] = 0) | (ps[2] = 0) | (ps[3] = 0)) < 0).count() >= 0
                 && (Integer) o[0] instanceof Integer n && (Long) 1000000007L instanceof Long P
                 && new long[52 * 52] instanceof long[] C && IntStream.range(0, 52).allMatch(i -> (C[i * 52] = 1) > 0 && IntStream.range(1, i + 1).allMatch(j -> (C[i * 52 + j] = (C[(i - 1) * 52 + j - 1] + C[(i - 1) * 52 + j]) % P) >= 0))
-                && new long[52] instanceof long[] F2 && (F2[3] = 1) > 0 && IntStream.range(4, 52).allMatch(L -> (F2[L] = F2[L - 1] * (L - 1) % P) > 0)
+                && new long[52] instanceof long[] F2 && (F2[3] = 2) > 0 && IntStream.range(4, 52).allMatch(L -> (F2[L] = F2[L - 1] * (L - 1) % P) > 0)
                 && new long[51 * 51 * 51] instanceof long[] G
                 && IntStream.range(0, 51).allMatch(z -> IntStream.range(0, 51).allMatch(y -> IntStream.range(0, 51 - y).allMatch(x -> (G[(z * 51 + y) * 51 + x] =
                         z > 0 ? ((x > 0 ? x * G[((z - 1) * 51 + y) * 51 + x - 1] : 0) + (y > 0 ? y * G[((z - 1) * 51 + y - 1) * 51 + x + 1] : 0)) % P

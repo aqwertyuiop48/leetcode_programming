@@ -1,5 +1,6 @@
 import java.util.*;
 import java.util.stream.*;
+import java.util.function.*;
 
 public class Main {
     public static void main(String[] args) throws Exception {
@@ -24,12 +25,12 @@ public class Main {
                         : (Integer) o[4 + 3 * m + s[0]] instanceof Integer c && (Integer) Math.min(c, n - 1) instanceof Integer B
                                 && IntStream.range(0, c).allMatch(j -> ew[epos[o[5 + 3 * m + s[0] + j] - 1]]++ > 0 || true)
                                 && (s[0] += 2 + c) > 0 && (en[0] = 1) > 0 && (enx[0] = -1) < 0 && (bh[0] = 0) == 0 && (inc[1] = 0) == 0 && (s[1] = 1) > 0
-                                && (s[3] = 0) == 0 && (s[4] = 0) == 0
-                                && (IntStream.range(0, 3 * (m + n) + 20).anyMatch(z -> s[4] != 0
-                                        ? s[5] < s[6] ? (((ln[0] = ew[s[5]] + ln[1] - d[eto[s[5]]] + inc[s[4]]) >= inc[eto[s[5]]] || ln[0] > B || (inc[eto[s[5]]] = (int) ln[0]) >= 0 && (en[s[1]] = eto[s[5]]) > 0 && (enx[s[1]] = bh[(int) ln[0]]) >= -1 && (bh[(int) ln[0]] = s[1]++) >= 0) | s[5]++ < 0) & false : (s[4] = 0) > 0
-                                        : bh[s[3]] == -1 ? s[3]++ >= B
+                                && (s[3] = 0) == 0 && (s[4] = 0) == 0 && (s[5] = 0) == 0 && (s[6] = 0) == 0 && (s[7] = 0) == 0
+                                && ((IntPredicate) e -> (ln[0] = ew[e] + ln[1] - d[eto[e]] + s[3]) >= inc[eto[e]] || ln[0] > B || (inc[eto[e]] = (int) ln[0]) >= 0 && (en[s[1]] = eto[e]) > 0 && (enx[s[1]] = bh[(int) ln[0]]) >= -1 && (bh[(int) ln[0]] = s[1]++) >= 0) instanceof IntPredicate rel
+                                && IntStream.range(0, 3 * (m + n) + 20).anyMatch(z -> ((s[5] < s[6] ? rel.test(s[5]++)
+                                        : bh[s[3]] == -1 ? s[3]++ >= B ? (s[7] = 1) > 0 : true
                                                 : (s[2] = bh[s[3]]) >= 0 && (bh[s[3]] = enx[s[2]]) >= -1
-                                                        && (inc[en[s[2]]] != s[3] || (s[4] = en[s[2]]) > 0 && (s[5] = st[s[4]]) >= 0 && (s[6] = st[s[4] + 1]) >= 0 && (ln[1] = d[s[4]]) >= 0) && false) || true)
+                                                        && (inc[en[s[2]]] != s[3] || (s[4] = en[s[2]]) > 0 && (s[5] = st[s[4]]) >= 0 && (s[6] = st[s[4] + 1]) >= 0 && (ln[1] = d[s[4]]) >= 0 && (s[5] >= s[6] || rel.test(s[5]++)))) || true) && s[7] != 0) | true
                                 && IntStream.range(0, s[1]).allMatch(j -> inc[en[j]] == 1 << 29 || (d[en[j]] += inc[en[j]]) >= 0 && (inc[en[j]] = 1 << 29) > 0)
                                 && IntStream.rangeClosed(0, B).allMatch(k -> (bh[k] = -1) < 0) ? "" : "")
                         .filter(x -> !x.isEmpty()).collect(Collectors.joining("\n")) : "");

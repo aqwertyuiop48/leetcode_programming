@@ -22,6 +22,6 @@ public class Main {
                         && (ptr[v] < st[v + 1] ? (Integer) adj[ptr[v]++] instanceof Integer c && (dep[c] = dep[v] + 1) >= 0 && (tin[c] = ++h[1]) > 0 && (stk[h[0]++] = c) > 0
                                 : (tout[v] = h[1] + 1) > 0 && --h[0] >= 0)))) || true)
                 ? IntStream.range(0, q).mapToObj(j -> (Integer) o[4 + 2 * k + 2 * j] instanceof Integer x && (Integer) last[o[5 + 2 * k + 2 * j]] instanceof Integer t
-                        && t != 0 && tin[t] >= tin[x] && tin[t] < tout[x] ? dep[t] - dep[x] + 1 : 0).map(String::valueOf).collect(Collectors.joining("\n")) : "");
+                        && t != 0 && t != x && tin[t] >= tin[x] && tin[t] < tout[x] ? tout[x] - tin[x] : 0).map(String::valueOf).collect(Collectors.joining("\n")) : "");
     }
 }

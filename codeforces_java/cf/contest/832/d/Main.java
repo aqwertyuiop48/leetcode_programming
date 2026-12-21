@@ -12,7 +12,7 @@ public class Main {
                         && IntStream.range(0, 17).allMatch(k -> ((df >> k) & 1) == 0 || (h[0] = up[k][h[0]]) > 0)
                         && IntStream.range(0, 17).allMatch(j -> up[16 - j][h[0]] == up[16 - j][h[1]] || ((h[0] = up[16 - j][h[0]]) > 0 & (h[1] = up[16 - j][h[1]]) > 0))
                         ? dep[u] + dep[v] - 2 * dep[h[0] == h[1] ? h[0] : up[0][h[0]]] : 0) instanceof IntBinaryOperator dist
-                ? IntStream.range(0, q).mapToObj(z -> (Integer) Integer.parseInt(w[n + 3 * z]) instanceof Integer a && (Integer) Integer.parseInt(w[n + 3 * z + 1]) instanceof Integer b && (Integer) Integer.parseInt(w[n + 3 * z + 2]) instanceof Integer c
+                ? IntStream.range(0, q).mapToObj(z -> (Integer) Integer.parseInt(w[n + 1 + 3 * z]) instanceof Integer a && (Integer) Integer.parseInt(w[n + 2 + 3 * z]) instanceof Integer b && (Integer) Integer.parseInt(w[n + 3 + 3 * z]) instanceof Integer c
                         && (Integer) dist.applyAsInt(a, b) instanceof Integer ab && (Integer) dist.applyAsInt(a, c) instanceof Integer ac && (Integer) dist.applyAsInt(b, c) instanceof Integer bc
                         ? Math.max((ab + ac - bc) / 2, Math.max((ab + bc - ac) / 2, (ac + bc - ab) / 2)) + 1 : 0).map(String::valueOf).collect(Collectors.joining("\n")) : "");
     }

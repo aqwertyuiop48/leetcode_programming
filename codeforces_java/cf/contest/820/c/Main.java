@@ -1,17 +1,14 @@
 import java.util.*;
-import java.util.function.*;
 import java.util.stream.*;
 
 public class Main {
     public static void main(String[] args) throws Exception {
-        System.out.print(new Scanner(System.in) instanceof Scanner sc && (Integer) sc.nextInt() instanceof Integer a && (Integer) sc.nextInt() instanceof Integer b && (Integer) sc.nextInt() instanceof Integer lo0 && (Integer) sc.nextInt() instanceof Integer hi0
-                && (Integer) (lo0 - 1) instanceof Integer lo && (Integer) (hi0 - 1) instanceof Integer hi
-                && (Integer) (lo < a ? 0 : 1 + (lo - a) / (a + b)) instanceof Integer kl && (Integer) (hi < a ? 0 : 1 + (hi - a) / (a + b)) instanceof Integer kr && (Integer) (a + b + 3) instanceof Integer V
-                && ((IntBinaryOperator) (k, x) -> IntStream.range(0, k == 0 ? a : a + b).filter(j -> (k == 0 ? j : a + (k - 1) * (a + b) + j) >= lo && (k == 0 ? j : a + (k - 1) * (a + b) + j) <= hi)
-                .map(j -> 1 << (k == 0 ? j : j < a ? x : (j - a) + (x <= j - a ? 1 : 0))).reduce(0, (u, w) -> u | w)) instanceof IntBinaryOperator mk
-                && IntStream.range(0, V).map(x -> mk.applyAsInt(kl, x)).toArray() instanceof int[] m1
-                && IntStream.range(0, V).map(x -> kr - kl != 0 ? mk.applyAsInt(kr, x) : 0).toArray() instanceof int[] m2
-                && IntStream.range(0, V).map(x -> kr - kl > 1 ? mk.applyAsInt(Math.max(kl + 1, 1), x) : 0).toArray() instanceof int[] m3
-                ? IntStream.range(0, V * V * V).map(i -> Integer.bitCount(m1[i / V / V] | m2[i / V % V] | m3[i % V])).min().getAsInt() : "");
+        System.out.print(new Scanner(System.in) instanceof Scanner sc && (Integer) sc.nextInt() instanceof Integer a && (Integer) sc.nextInt() instanceof Integer b && (Integer) sc.nextInt() instanceof Integer l && (Integer) sc.nextInt() instanceof Integer r
+                && (Integer) (2 * (a + b)) instanceof Integer P && new int[a + P] instanceof int[] s
+                && IntStream.range(0, a + P).allMatch(p -> p < a ? (s[p] = p) >= 0
+                        : true
+ && ((p - a) % (a + b) < b ? (s[p] = s[a + (p - a) / (a + b) * (a + b) - 1]) >= 0
+                                        : (s[p] = IntStream.range(0, 64).filter(v -> IntStream.range(p - (p - a) % (a + b) + b - a, p - (p - a) % (a + b) + b).noneMatch(i -> s[i] == v)).skip((p - a) % (a + b) - b).findFirst().getAsInt()) >= 0))
+                ? IntStream.rangeClosed(l - 1, Math.min(r - 1, Math.max(l - 1, a) + P - 1)).map(p -> s[p < a ? p : a + (p - a) % P]).distinct().count() : "");
     }
 }

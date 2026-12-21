@@ -7,29 +7,26 @@ public class Main {
         System.out.print(System.in.readAllBytes() instanceof byte[] raw && new int[raw.length / 2 + 8] instanceof int[] o && new int[4] instanceof int[] ps
                 && IntStream.rangeClosed(0, raw.length).map(i -> i < raw.length ? raw[i] : 32).filter(x -> x >= 48 ? ((ps[1] = ps[1] * 10 + x - 48) | (ps[2] = 1)) < 0
                         : ps[2] == 1 && ((o[ps[0]++] = ps[1]) | (ps[1] = 0) | (ps[2] = 0)) < 0).count() >= 0
-                && (Integer) o[0] instanceof Integer n && new int[n + 2] instanceof int[] key && new int[n + 2] instanceof int[] lz && new int[n + 2] instanceof int[] lc && new int[n + 2] instanceof int[] rc
-                && new Random(7).ints(n + 2).toArray() instanceof int[] pri && new int[8] instanceof int[] h && new int[8] instanceof int[] st && new int[8] instanceof int[] g && new int[8] instanceof int[] sv
-                && ((IntPredicate) (x -> lz[x] == 0 || (lc[x] == 0 || (key[lc[x]] += lz[x]) > 0 && (lz[lc[x]] += lz[x]) > 0) && (rc[x] == 0 || (key[rc[x]] += lz[x]) > 0 && (lz[rc[x]] += lz[x]) > 0) && (lz[x] = 0) == 0)) instanceof IntPredicate push
-                && ((IntPredicate) (x -> g[3] == 0 ? (g[2] = x) >= 0 : g[4] == 1 ? (rc[g[3]] = x) >= 0 : (lc[g[3]] = x) >= 0)) instanceof IntPredicate attach
-                && ((IntBinaryOperator) ((t, v) -> (st[0] = t) >= 0 && (st[1] = 0) == 0 && (st[2] = 0) == 0 && (h[0] = 0) == 0 && (h[1] = 0) == 0
-                        && IntStream.range(0, Integer.MAX_VALUE).anyMatch(z -> st[0] == 0 || push.test(st[0]) && (key[st[0]] < v
-                                ? (st[1] == 0 ? (h[0] = st[0]) > 0 : (rc[st[1]] = st[0]) > 0) && (st[1] = st[0]) > 0 && (st[0] = rc[st[0]]) >= 0
-                                : (st[2] == 0 ? (h[1] = st[0]) > 0 : (lc[st[2]] = st[0]) > 0) && (st[2] = st[0]) > 0 && (st[0] = lc[st[0]]) >= 0) && false)
-                        && (st[1] == 0 || (rc[st[1]] = 0) == 0) && (st[2] == 0 || (lc[st[2]] = 0) == 0) ? 1 : 0)) instanceof IntBinaryOperator split
-                && ((IntBinaryOperator) ((a, b) -> (g[0] = a) >= 0 && (g[1] = b) >= 0 && (g[2] = 0) == 0 && (g[3] = 0) == 0 && (g[4] = 0) == 0
-                        && IntStream.range(0, Integer.MAX_VALUE).anyMatch(z -> g[0] == 0 || g[1] == 0
-                                ? attach.test(g[0] == 0 ? g[1] : g[0])
-                                : (pri[g[0]] > pri[g[1]] ? push.test(g[0]) && attach.test(g[0]) && (g[3] = g[0]) > 0 && (g[4] = 1) > 0 && (g[0] = rc[g[0]]) >= 0
-                                        : push.test(g[1]) && attach.test(g[1]) && (g[3] = g[1]) > 0 && (g[4] = 0) == 0 && (g[1] = lc[g[1]]) >= 0) && false)
-                        ? g[2] : -1)) instanceof IntBinaryOperator merge
-                && IntStream.rangeClosed(1, n).allMatch(i -> (key[i] = o[2 * i - 1]) > 0 && split.applyAsInt(sv[2], o[2 * i - 1]) == 1 && (sv[0] = h[0]) >= 0 && split.applyAsInt(h[1], o[2 * i]) == 1
-                        && (sv[4] = h[0]) >= 0 && (sv[1] = h[1]) >= 0 && (sv[4] == 0 || ++key[sv[4]] > 0 && ++lz[sv[4]] > 0)
-                        && (sv[1] == 0 || (st[3] = sv[1]) > 0 && (st[4] = 0) == 0
-                                && IntStream.range(0, Integer.MAX_VALUE).anyMatch(z -> push.test(st[3]) && (lc[st[3]] == 0
-                                        ? (st[4] == 0 ? (sv[1] = rc[st[3]]) >= 0 : (lc[st[4]] = rc[st[3]]) >= 0) && sv[3]-- >= 0
-                                        : (st[4] = st[3]) > 0 && (st[3] = lc[st[3]]) > 0 && false))
-                                && true)
-                        && sv[3]++ >= 0 && (sv[2] = merge.applyAsInt(merge.applyAsInt(merge.applyAsInt(sv[0], i), sv[4]), sv[1])) >= 0)
-                ? sv[3] : "");
+                && (Integer) o[0] instanceof Integer n && new int[(n / 2048 + 4) * 4096] instanceof int[] arr && new int[n + 2] instanceof int[] tmp
+                && new int[n / 2048 + 4] instanceof int[] sz && new int[n / 2048 + 4] instanceof int[] st && new int[16] instanceof int[] s && (s[1] = 1) > 0
+                && ((IntUnaryOperator) (j -> arr[j * 4096 + sz[j] - 1] + st[j] + sz[j] - 1)) instanceof IntUnaryOperator lastA
+                && ((IntPredicate) (v -> s[0] == 0 || lastA.applyAsInt(s[1] - 1) < v ? (s[2] = s[1] - 1) >= 0 && (s[3] = sz[s[2]]) >= 0 && (s[4] = s[0]) >= 0
+                        : (s[5] = 0) == 0 && (s[6] = s[1]) > 0
+                                && IntStream.range(0, 32).anyMatch(z -> s[5] >= s[6] || (((s[7] = (s[5] + s[6]) >>> 1) >= 0 && lastA.applyAsInt(s[7]) >= v) ? (s[6] = s[7]) < 0 : (s[5] = s[7] + 1) < 0))
+                                && (s[5] == s[1] ? (s[2] = s[1] - 1) >= 0 && (s[3] = sz[s[2]]) >= 0 && (s[4] = s[0]) >= 0
+                                        : (s[2] = s[5]) >= 0 && (s[5] = 0) == 0 && (s[6] = sz[s[2]] - 1) >= 0
+                                                && IntStream.range(0, 32).anyMatch(z -> s[5] >= s[6] || (((s[7] = (s[5] + s[6]) >>> 1) >= 0 && arr[s[2] * 4096 + s[7]] + st[s[2]] + s[7] >= v) ? (s[6] = s[7]) < 0 : (s[5] = s[7] + 1) < 0))
+                                                && (s[3] = s[5]) >= 0 && (s[4] = st[s[2]] + s[5]) >= 0))) instanceof IntPredicate loc
+                && ((IntPredicate) (x -> IntStream.range(0, s[1]).peek(j -> System.arraycopy(arr, j * 4096, tmp, st[j], sz[j])).sum() >= 0 && (s[8] = (s[0] + 2047) / 2048) > 0
+                        && IntStream.range(0, s[8]).peek(j -> System.arraycopy(tmp, j * 2048, arr, j * 4096, Math.min(2048, s[0] - j * 2048))).sum() >= 0
+                        && IntStream.range(0, s[8]).filter(j -> (sz[j] = Math.min(2048, s[0] - j * 2048)) > 0 && (st[j] = j * 2048) >= 0).count() >= 0 && (s[1] = s[8]) > 0)) instanceof IntPredicate rb
+                && IntStream.rangeClosed(1, n).allMatch(i -> loc.test(o[2 * i - 1]) && (s[9] = s[2]) >= 0 && (s[10] = s[3]) >= 0 && (s[11] = s[4]) >= 0
+                        && loc.test(o[2 * i]) && (s[12] = s[4] < s[0] ? 1 : 0) >= 0
+                        && (s[12] == 0 || IntStream.of(0).peek(z -> System.arraycopy(arr, s[2] * 4096 + s[3] + 1, arr, s[2] * 4096 + s[3], sz[s[2]] - s[3] - 1)).sum() >= 0 && sz[s[2]]-- > 0)
+                        && IntStream.range(s[9] + 1, s[12] == 1 ? s[2] + 1 : s[1]).filter(j -> ++st[j] > 0).count() >= 0
+                        && IntStream.of(0).peek(z -> System.arraycopy(arr, s[9] * 4096 + s[10], arr, s[9] * 4096 + s[10] + 1, sz[s[9]] - s[10])).sum() >= 0
+                        && (arr[s[9] * 4096 + s[10]] = o[2 * i - 1] - s[11]) * 0 == 0 && sz[s[9]]++ >= 0 && (s[12] == 1 || s[0]++ >= 0)
+                        && (sz[s[9]] < 4095 && (s[12] == 0 || sz[s[2]] > 0) || rb.test(0)))
+                ? s[0] : "");
     }
 }
