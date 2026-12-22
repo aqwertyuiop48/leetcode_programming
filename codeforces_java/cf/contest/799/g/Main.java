@@ -60,7 +60,7 @@ public class Main {
                                         && (ib[17] = 0) == 0 && (bs[0] = 0) == 0 && (bs[1] = Math.PI) > 0 && (g[0] = 0) == 0 && ev.test(0) && (bs[2] = g[3] - HA) > -1e300
                                         && (ib[12] = ib[7]) >= 0 && (ib[14] = ib[8]) >= 0
                                         && (g[0] = Math.PI) > 0 && ev.test(0) && (ib[13] = ib[7]) >= 0 && (ib[15] = ib[8]) >= 0
-                                        && (ib[17] = 0) == 0 && (IntStream.range(0, 150).anyMatch(t -> bs[1] - bs[0] < 1e-10
+                                        && (ib[17] = 0) == 0 && (IntStream.range(0, 150).anyMatch(t -> bs[1] - bs[0] < 1e-15
                                                 || ((ib[17] = ib[13] > ib[12] ? 1 : ib[15] > ib[14] ? 2 : 0) >= 0
                                                 && (ib[17] == 1 ? (ib[18] = ((ib[12] + ib[13] + 1) >> 1) - 1) >= 0 && (g[1] = vx[ib[18] + 1] - P[0]) > -1e300 && (g[2] = vy[ib[18] + 1] - P[1]) > -1e300 && (g[0] = Math.atan2(g[2], g[1])) > -1e300
                                                         : ib[17] == 2 ? (ib[18] = ((ib[14] + ib[15] + 1) >> 1) - 1) >= 0 && (g[1] = P[0] - vx[ib[18] + 1]) > -1e300 && (g[2] = P[1] - vy[ib[18] + 1]) > -1e300 && (g[0] = Math.atan2(g[2], g[1])) > -1e300
@@ -70,8 +70,8 @@ public class Main {
                                                         ? (bs[0] = g[0]) >= 0 && (ib[12] = ib[17] == 1 ? ib[7] + 1 : ib[7]) >= 0 && (ib[14] = ib[17] == 2 ? ib[8] + 1 : ib[8]) >= 0
                                                         : (bs[1] = g[0]) >= 0 && (ib[13] = ib[7]) >= 0 && (ib[15] = ib[8]) >= 0)
                                                 && false)) | true)
-                                        && (Long) Math.round(((bs[0] + bs[1]) / 2 >= Math.PI - 1e-9 ? 0 : (bs[0] + bs[1]) / 2) * 1e12) instanceof Long rv
-                                        && sb.append(rv / 1000000000000L).append('.').append(Long.toString(rv % 1000000000000L + 1000000000000L).substring(1)).append('\n') != null))
+                                        && (Long) Math.round(((bs[0] + bs[1]) / 2 >= Math.PI - 1e-9 ? 0 : (bs[0] + bs[1]) / 2) * 1e15) instanceof Long rv
+                                        && sb.append(rv / 1000000000000000L).append('.').append(Long.toString(rv % 1000000000000000L + 1000000000000000L).substring(1)).append('\n') != null))
                 ? sb.toString() : "");
     }
 }
