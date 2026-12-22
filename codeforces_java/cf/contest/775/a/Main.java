@@ -49,6 +49,14 @@ public class Main {
                         && (pm[ev[e] * 6 + a / 7] ^= 1 << (a % 7)) >= 0 && (pm[ev[e] * 6 + b / 7] ^= 1 << (b % 7)) >= 0 && --cnt[a] >= -1 && ++cnt[b] >= 0 && (ec[e] = b) >= 0 ? 0 : 0) instanceof IntBinaryOperator mv
                 && ((IntBinaryOperator) (e, ab) -> cst[gm[eu[e] * 6 + (ab >> 6) / 7]] + cst[pm[ev[e] * 6 + (ab >> 6) / 7]] + ((ab & 63) / 7 == (ab >> 6) / 7 ? 0 : cst[gm[eu[e] * 6 + (ab & 63) / 7]] + cst[pm[ev[e] * 6 + (ab & 63) / 7]])) instanceof IntBinaryOperator lc
                 && ((IntSupplier) () -> IntStream.range(0, n * 6).map(t -> cst[gm[t]]).sum() + IntStream.range(0, m * 6).map(t -> cst[pm[t]]).sum()) instanceof IntSupplier tot
+                && new long[]{System.nanoTime(), 88172645463325252L, 0L, 0L} instanceof long[] sa && (sa[2] = sa[0] + (dl[0] - sa[0]) * 85 / 100) > 0
+                && (IntStream.range(0, 1 << 30).anyMatch(it -> (it & 63) == 0 && (sa[3] = (long) (6000 * Math.max(0.02, 1.0 - (System.nanoTime() - sa[0]) / (double) (sa[2] - sa[0])))) >= 0 && System.nanoTime() > sa[2]
+                        || T > 0 && (sa[1] ^= sa[1] << 13) != 0 && (sa[1] ^= sa[1] >>> 7) != 0 && (sa[1] ^= sa[1] << 17) != 0
+                        && (Integer) (int) ((sa[1] >>> 33) % T) instanceof Integer e && (Integer) ec[e] instanceof Integer s && (Integer) (int) ((sa[1] & 0xFFFFFFL) % 42) instanceof Integer t
+                        && t != s && cnt[t] < A && (gm[eu[e] * 6 + t / 7] >> (t % 7) & 1) == 0 && (pm[ev[e] * 6 + t / 7] >> (t % 7) & 1) == 0
+                        && (Integer) lc.applyAsInt(e, s * 64 + t) instanceof Integer before && mv.applyAsInt(e, t) == 0 && (Integer) lc.applyAsInt(e, s * 64 + t) instanceof Integer after
+                        && (after <= before || (sa[1] >>> 40) / 16777216.0 < Math.exp((before - after) / (sa[3] / 1000.0)) || mv.applyAsInt(e, s) == 0)
+                        && false) || true)
                 && (IntStream.range(0, 100000).anyMatch(r -> !(System.nanoTime() < dl[0] && (imp[0] = 0) == 0
                         && IntStream.range(0, 42).allMatch(s1 -> System.nanoTime() < dl[0] && IntStream.range(s1 + 1, 42).allMatch(s2 -> cnt[s1] + cnt[s2] == 0 || (bd[0] = tot.getAsInt()) >= 0
                                 && IntStream.range(0, T).allMatch(e -> ec[e] != s1 && ec[e] != s2 || mv.applyAsInt(e, ec[e] == s1 ? s2 : s1) == 0)

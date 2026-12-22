@@ -18,20 +18,22 @@ public class Main {
                 && (Double) (pc[n] / 2) instanceof Double HA
                 && new double[2] instanceof double[] P && new double[2] instanceof double[] R
                 && new double[12] instanceof double[] g && new double[4] instanceof double[] bs && new int[20] instanceof int[] ib
-                && ((IntPredicate) (zz -> (ib[2] = ib[0]) >= 0 && (ib[3] = ib[1]) >= 0
-                        && (g[10] = (ib[16] == 0 ? 1 : -1) * (R[0] * g[2] - R[1] * g[1])) > -1e300
-                        && (g[11] = (ib[16] == 0 ? 1 : -1) * (R[0] * g[1] + R[1] * g[2])) > -1e300
-                        && (ib[11] = g[10] > 0 || (g[10] == 0 && g[11] > 0) ? 0 : 1) >= 0
-                        && IntStream.range(0, 17).allMatch(t -> ib[2] >= ib[3]
-                                || (ib[5] = (ib[2] + ib[3] + 1) >> 1) > 0
+                && new IntPredicate[1] instanceof IntPredicate[] rs
+                && (rs[0] = t -> ib[2] >= ib[3]
+                                || ((ib[5] = (ib[2] + ib[3] + 1) >> 1) > 0
                                 && (ib[6] = R[0] * (vy[ib[5]] - P[1]) - R[1] * (vx[ib[5]] - P[0]) > 0
                                         || (R[0] * (vy[ib[5]] - P[1]) - R[1] * (vx[ib[5]] - P[0]) == 0 && R[0] * (vx[ib[5]] - P[0]) + R[1] * (vy[ib[5]] - P[1]) > 0) ? 0 : 1) >= 0
                                 && (ib[5] == ib[9] || (ib[6] != ib[11] ? ib[6] < ib[11]
                                         : (ib[16] == 0 ? 1 : -1) * ((vx[ib[5]] - P[0]) * g[2] - (vy[ib[5]] - P[1]) * g[1]) >= 0)
-                                        ? (ib[2] = ib[5]) >= 0 : (ib[3] = ib[5] - 1) >= -1)))) instanceof IntPredicate sec
-                && ((IntPredicate) (zz -> (g[1] = Math.cos(g[0])) > -2 && (g[2] = Math.sin(g[0])) > -2
-                        && (ib[0] = ib[12]) >= 0 && (ib[1] = ib[13]) >= 0 && (ib[16] = 0) == 0 && sec.test(0) && (ib[7] = ib[2]) >= 0
-                        && (ib[0] = ib[14]) >= 0 && (ib[1] = ib[15]) >= 0 && (ib[16] = 1) > 0 && sec.test(0) && (ib[8] = ib[2]) >= 0
+                                        ? (ib[2] = ib[5]) >= 0 : (ib[3] = ib[5] - 1) >= -1) && rs[0].test(0))) != null
+                && ((IntPredicate) (zz -> (ib[2] = ib[0]) >= 0 && (ib[3] = ib[1]) >= 0
+                        && (g[10] = (ib[16] == 0 ? 1 : -1) * (R[0] * g[2] - R[1] * g[1])) > -1e300
+                        && (g[11] = (ib[16] == 0 ? 1 : -1) * (R[0] * g[1] + R[1] * g[2])) > -1e300
+                        && (ib[11] = g[10] > 0 || (g[10] == 0 && g[11] > 0) ? 0 : 1) >= 0
+                        && rs[0].test(0))) instanceof IntPredicate sec
+                && ((IntPredicate) (zz -> (ib[17] != 0 || (g[1] = Math.cos(g[0])) > -2 && (g[2] = Math.sin(g[0])) > -2)
+                        && (ib[17] == 1 ? (ib[7] = ib[18]) >= 0 : (ib[0] = ib[12]) >= 0 && (ib[1] = ib[13]) >= 0 && (ib[16] = 0) == 0 && sec.test(0) && (ib[7] = ib[2]) >= 0)
+                        && (ib[17] == 2 ? (ib[8] = ib[18]) >= 0 : (ib[0] = ib[14]) >= 0 && (ib[1] = ib[15]) >= 0 && (ib[16] = 1) > 0 && sec.test(0) && (ib[8] = ib[2]) >= 0)
                         && (g[4] = ((vx[ib[7]] - P[0]) * (vy[ib[7] + 1] - vy[ib[7]]) - (vy[ib[7]] - P[1]) * (vx[ib[7] + 1] - vx[ib[7]])) / (g[1] * (vy[ib[7] + 1] - vy[ib[7]]) - g[2] * (vx[ib[7] + 1] - vx[ib[7]]))) > -1e300
                         && (g[5] = ((vx[ib[8]] - P[0]) * (vy[ib[8] + 1] - vy[ib[8]]) - (vy[ib[8]] - P[1]) * (vx[ib[8] + 1] - vx[ib[8]])) / (-g[1] * (vy[ib[8] + 1] - vy[ib[8]]) + g[2] * (vx[ib[8] + 1] - vx[ib[8]]))) > -1e300
                         && (g[6] = P[0] + g[4] * g[1]) > -1e300 && (g[7] = P[1] + g[4] * g[2]) > -1e300
@@ -55,12 +57,19 @@ public class Main {
                                         && (ib[9] = vy[ib[9]] - P[1] == 0 && vx[ib[9]] - P[0] > 0 ? (ib[9] == 0 ? n - 1 : ib[9] - 1) : ib[9]) >= 0
                                         && (R[0] = 1) > 0 && (R[1] = 0) == 0
                                         && (ib[12] = ib[9]) >= 0 && (ib[13] = ib[9] + n - 1) >= 0 && (ib[14] = ib[9]) >= 0 && (ib[15] = ib[9] + n) >= 0
-                                        && (bs[0] = 0) == 0 && (bs[1] = Math.PI) > 0 && (g[0] = 0) == 0 && ev.test(0) && (bs[2] = g[3] - HA) > -1e300
+                                        && (ib[17] = 0) == 0 && (bs[0] = 0) == 0 && (bs[1] = Math.PI) > 0 && (g[0] = 0) == 0 && ev.test(0) && (bs[2] = g[3] - HA) > -1e300
                                         && (ib[12] = ib[7]) >= 0 && (ib[14] = ib[8]) >= 0
-                                        && IntStream.range(0, 34).allMatch(t -> (g[0] = (bs[0] + bs[1]) / 2) >= 0 && ev.test(0)
+                                        && (g[0] = Math.PI) > 0 && ev.test(0) && (ib[13] = ib[7]) >= 0 && (ib[15] = ib[8]) >= 0
+                                        && (ib[17] = 0) == 0 && (IntStream.range(0, 150).anyMatch(t -> bs[1] - bs[0] < 1e-10
+                                                || ((ib[17] = ib[13] > ib[12] ? 1 : ib[15] > ib[14] ? 2 : 0) >= 0
+                                                && (ib[17] == 1 ? (ib[18] = ((ib[12] + ib[13] + 1) >> 1) - 1) >= 0 && (g[1] = vx[ib[18] + 1] - P[0]) > -1e300 && (g[2] = vy[ib[18] + 1] - P[1]) > -1e300 && (g[0] = Math.atan2(g[2], g[1])) > -1e300
+                                                        : ib[17] == 2 ? (ib[18] = ((ib[14] + ib[15] + 1) >> 1) - 1) >= 0 && (g[1] = P[0] - vx[ib[18] + 1]) > -1e300 && (g[2] = P[1] - vy[ib[18] + 1]) > -1e300 && (g[0] = Math.atan2(g[2], g[1])) > -1e300
+                                                        : (g[0] = (bs[0] + bs[1]) / 2) >= 0)
+                                                && ev.test(0)
                                                 && ((g[3] - HA) * bs[2] > 0
-                                                        ? (bs[0] = g[0]) >= 0 && (ib[12] = ib[7]) >= 0 && (ib[14] = ib[8]) >= 0
-                                                        : (bs[1] = g[0]) >= 0 && (ib[13] = ib[7]) >= 0 && (ib[15] = ib[8]) >= 0))
+                                                        ? (bs[0] = g[0]) >= 0 && (ib[12] = ib[17] == 1 ? ib[7] + 1 : ib[7]) >= 0 && (ib[14] = ib[17] == 2 ? ib[8] + 1 : ib[8]) >= 0
+                                                        : (bs[1] = g[0]) >= 0 && (ib[13] = ib[7]) >= 0 && (ib[15] = ib[8]) >= 0)
+                                                && false)) | true)
                                         && (Long) Math.round(((bs[0] + bs[1]) / 2 >= Math.PI - 1e-9 ? 0 : (bs[0] + bs[1]) / 2) * 1e12) instanceof Long rv
                                         && sb.append(rv / 1000000000000L).append('.').append(Long.toString(rv % 1000000000000L + 1000000000000L).substring(1)).append('\n') != null))
                 ? sb.toString() : "");

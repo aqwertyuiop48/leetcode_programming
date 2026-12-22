@@ -39,7 +39,7 @@ public class Main {
                 && (--deg[nb] != 1 || (qu[qt[0]++] = nb) > 0))
             && new int[n + 1] instanceof int[] dep
             && IntStream.iterate(m - 1, i -> i >= 0, i -> i - 1).allMatch(i -> (dep[qu[i]] = dep[par[qu[i]]] + 1) > 0)
-            && IntStream.range(0, m).mapToLong(e -> (long) tk[3 + 3 * e] << 34 | (long) (131071 - dep[cn[e]]) << 17 | e).sorted().toArray() instanceof long[] ks
+            && IntStream.range(0, m).mapToLong(e -> ((long) tk[3 + 3 * e] << 34 | (long) (131071 - dep[cn[e]]) << 17 | e) ^ Long.MIN_VALUE).sorted().toArray() instanceof long[] ks
             && IntStream.range(0, m).map(i -> (int) (ks[i] & 131071L)).toArray() instanceof int[] od
             && IntStream.range(0, m).filter(i -> i == 0 || (ks[i] >> 34) != (ks[i - 1] >> 34)).toArray() instanceof int[] gs
             && IntStream.rangeClosed(0, n).toArray() instanceof int[] p

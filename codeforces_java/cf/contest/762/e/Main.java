@@ -5,24 +5,34 @@ import java.util.stream.*;
 public class Main {
     public static void main(String[] args) throws Exception {
         System.out.println(System.in.readAllBytes() instanceof byte[] raw && new int[raw.length / 2 + 2] instanceof int[] o && new int[4] instanceof int[] st
-                && IntStream.rangeClosed(0, raw.length).map(i -> i < raw.length ? raw[i] : 32).filter(x -> x >= 48 ? ((st[1] = st[1] * 10 + x - 48) | (st[2] = 1)) < 0 : x == 45 ? (st[3] = 1) < 0 : st[2] == 1 && ((o[st[0]++] = st[3] == 1 ? -st[1] : st[1]) | (st[1] = 0) | (st[2] = 0) | (st[3] = 0)) < 0).count() >= 0
-                && (Integer) o[0] instanceof Integer n && (Integer) o[1] instanceof Integer k
-                && new int[10002] instanceof int[] fc && IntStream.range(0, n).allMatch(i -> ++fc[o[4 + 3 * i]] > 0) && new int[10003] instanceof int[] off
-                && IntStream.rangeClosed(1, 10002).allMatch(f -> (off[f] = off[f - 1] + fc[f - 1]) >= 0)
-                && IntStream.range(0, n).boxed().sorted(Comparator.comparingInt(i -> o[2 + 3 * i])).mapToInt(i -> i).toArray() instanceof int[] byX
-                && new int[n] instanceof int[] xs && new int[n] instanceof int[] pos && new int[10002] instanceof int[] fill
-                && Arrays.stream(byX).allMatch(i -> (Integer) o[4 + 3 * i] instanceof Integer f && (pos[i] = fill[f]) >= 0 && (xs[off[f] + fill[f]++] = o[2 + 3 * i]) > -1)
-                && new int[21 * n] instanceof int[] A && new int[21 * n] instanceof int[] B && new int[10002] instanceof int[] p1 && new int[10002] instanceof int[] p2
-                && IntStream.range(0, n).boxed().sorted(Comparator.comparingInt(i -> o[2 + 3 * i] - o[3 + 3 * i])).allMatch(j -> (Integer) (o[2 + 3 * j] - o[3 + 3 * j]) instanceof Integer v && (Integer) o[4 + 3 * j] instanceof Integer f
-                        && IntStream.rangeClosed(Math.max(1, f - k), Math.min(10000, f + k)).allMatch(g -> (A[21 * j + g - f + k] = (p1[g] = IntStream.range(p1[g], fc[g]).filter(t -> xs[off[g] + t] >= v).findFirst().orElse(fc[g]))) >= 0))
-                && IntStream.range(0, n).boxed().sorted(Comparator.comparingInt(i -> o[2 + 3 * i] + o[3 + 3 * i])).allMatch(j -> (Integer) (o[2 + 3 * j] + o[3 + 3 * j]) instanceof Integer v && (Integer) o[4 + 3 * j] instanceof Integer f
-                        && IntStream.rangeClosed(Math.max(1, f - k), Math.min(10000, f + k)).allMatch(g -> (B[21 * j + g - f + k] = (p2[g] = IntStream.range(p2[g], fc[g]).filter(t -> xs[off[g] + t] > v).findFirst().orElse(fc[g]))) >= 0))
-                && new int[n + 10005] instanceof int[] inb && new int[n / 256 + 10005] instanceof int[] bp && new long[1] instanceof long[] ans
-                && IntStream.range(0, n).boxed().sorted(Comparator.comparingInt(i -> -o[3 + 3 * i])).allMatch(j -> (Integer) o[2 + 3 * j] instanceof Integer x && (Integer) o[3 + 3 * j] instanceof Integer r && (Integer) o[4 + 3 * j] instanceof Integer f
-                        && (ans[0] += IntStream.rangeClosed(Math.max(1, f - k), Math.min(10000, f + k)).filter(g -> fc[g] > 0).mapToLong(g -> (Integer) A[21 * j + g - f + k] instanceof Integer a && (Integer) B[21 * j + g - f + k] instanceof Integer b
-                            ? bp[(off[g] >> 8) + g + (b >> 8)] + inb[off[g] + g + b] - bp[(off[g] >> 8) + g + (a >> 8)] - inb[off[g] + g + a] : 0).sum()) >= 0
-                        && IntStream.rangeClosed(pos[j] + 1, Math.min(fc[f], pos[j] | 255)).allMatch(i -> ++inb[off[f] + f + i] > 0)
-                        && IntStream.rangeClosed((pos[j] >> 8) + 1, fc[f] >> 8).allMatch(b -> ++bp[(off[f] >> 8) + f + b] > 0))
+                && IntStream.rangeClosed(0, raw.length).allMatch(i -> (Integer) (i < raw.length ? (int) raw[i] : 32) instanceof Integer x && ((x >= 48 ? ((st[1] = st[1] * 10 + x - 48) | (st[2] = 1)) < 0 : x == 45 ? (st[3] = 1) < 0 : st[2] == 1 && ((o[st[0]++] = st[3] == 1 ? -st[1] : st[1]) | (st[1] = 0) | (st[2] = 0) | (st[3] = 0)) < 0) | true))
+                && (Integer) o[0] instanceof Integer n && (Integer) o[1] instanceof Integer k && (Integer) (21 * n) instanceof Integer N21
+                && new int[10042] instanceof int[] fc && IntStream.range(0, n).allMatch(i -> ++fc[o[4 + 3 * i] + 10] > 0) && new int[10043] instanceof int[] off
+                && IntStream.rangeClosed(1, 10042).allMatch(g -> (off[g] = off[g - 1] + fc[g - 1]) >= 0)
+                && new long[n] instanceof long[] R0 && new long[n] instanceof long[] R1 && new long[n] instanceof long[] R2 && new long[n] instanceof long[] R3
+                && IntStream.range(0, n).allMatch(i -> (R0[i] = ((long) (o[4 + 3 * i] + 10) << 49) | ((long) (o[2 + 3 * i] + 1000000000) << 17) | i) > 0
+                        && (R1[i] = ((long) (o[4 + 3 * i] + 10) << 49) | ((long) (o[2 + 3 * i] - o[3 + 3 * i]) + 2000000000L << 17) | i) > 0
+                        && (R2[i] = ((long) (o[4 + 3 * i] + 10) << 49) | ((long) (o[2 + 3 * i] + o[3 + 3 * i] + 1) + 2000000000L << 17) | i) > 0
+                        && (R3[i] = ((long) (1000000001 - o[3 + 3 * i]) << 20) | i) > 0)
+                && Arrays.stream(R0).sorted().toArray() instanceof long[] K0 && Arrays.stream(R1).sorted().toArray() instanceof long[] K1
+                && Arrays.stream(R2).sorted().toArray() instanceof long[] K2 && Arrays.stream(R3).sorted().toArray() instanceof long[] K3
+                && new int[n] instanceof int[] xs && new int[n] instanceof int[] pos && new int[2 * n] instanceof int[] QV && new int[2 * n] instanceof int[] QI
+                && new int[n] instanceof int[] tj && new int[n] instanceof int[] tf && new int[n] instanceof int[] tp && new int[n] instanceof int[] ti
+                && IntStream.range(0, n).allMatch(e -> ((xs[e] = (int) (((K0[e] >>> 17) & 4294967295L) - 1000000000L)) & 0) == 0 && (pos[(int) (K0[e] & 131071)] = e - off[(int) (K0[e] >>> 49)]) >= 0
+                        && ((QV[e] = (int) (((K1[e] >>> 17) & 4294967295L) - 2000000000L)) & 0) == 0 && (QI[e] = (int) (K1[e] & 131071)) >= 0
+                        && ((QV[n + e] = (int) (((K2[e] >>> 17) & 4294967295L) - 2000000000L)) & 0) == 0 && (QI[n + e] = (int) (K2[e] & 131071)) >= 0
+                        && (tj[e] = (int) (K3[e] & 1048575)) >= 0 && (tf[e] = o[4 + 3 * tj[e]] + 10) > 0 && (ti[e] = 21 * tj[e]) >= 0)
+                && IntStream.range(0, n).allMatch(e -> (tp[e] = pos[tj[e]]) >= 0)
+                && new int[210100] instanceof int[] PT && new int[420300] instanceof int[] CS && new int[2] instanceof int[] pc
+                && IntStream.range(0, 10042 * 21).allMatch(e -> (e % 21 <= 2 * k && (Integer) (e / 21 - k + e % 21) instanceof Integer gs && gs >= 0 && gs < 10042 && fc[e / 21] > 0 && fc[gs] > 0
+                        && (PT[pc[0]] = e) >= 0 && (CS[2 * pc[0] + 1] = CS[2 * pc[0]] + fc[e / 21] + fc[gs]) > 0 && (CS[2 * pc[0] + 2] = CS[2 * pc[0] + 1] + fc[e / 21] + fc[gs]) > 0 && ++pc[0] > 0) | true)
+                && (Integer) CS[2 * pc[0]] instanceof Integer T && new int[2 * 21 * n] instanceof int[] AB && new int[12] instanceof int[] ms && (ms[0] = -1) < 0 | true
+                && IntStream.range(0, (T >> 16) + 1).allMatch(c -> IntStream.range(c << 16, Math.min(T, (c + 1) << 16)).filter(s -> (s < ms[3] || (++ms[0] >= 0 && (ms[9] = PT[ms[0] >> 1]) >= 0 && (ms[10] = ms[9] / 21 - k + ms[9] % 21) >= 0
+                        && (ms[1] = 0) == 0 && (ms[2] = 0) == 0 && (ms[3] = CS[ms[0] + 1]) > 0 && (ms[4] = fc[ms[10]]) > 0 && (ms[5] = fc[ms[9] / 21]) > 0 && (ms[6] = off[ms[10]]) >= 0
+                        && (ms[7] = (ms[0] & 1) * n + off[ms[9] / 21]) >= 0 && (ms[8] = (ms[0] & 1) * N21 + ms[9] % 21) >= 0))
+                        && (ms[2] < ms[5] && (ms[1] >= ms[4] || QV[ms[7] + ms[2]] <= xs[ms[6] + ms[1]]) ? (AB[ms[8] + 21 * QI[ms[7] + ms[2]]] = ms[1]) >= 0 && ++ms[2] > 0 : ++ms[1] > 0)).count() >= 0)
+                && new int[n + 10100] instanceof int[] inb && new int[(n >> 6) + 10100] instanceof int[] mid && new int[(n >> 12) + 10100] instanceof int[] top && new long[1] instanceof long[] ans
+                && IntStream.range(0, (n + 511) / 512).allMatch(c -> (ans[0] += IntStream.range(c * 512 * 256, Math.min(n, c * 512 + 512) * 256).mapToLong(e -> (e & 255) < 21 ? (long) ((inb[off[(tf[(e >> 8)] - k + (e & 255))] + (tf[(e >> 8)] - k + (e & 255)) + AB[(ti[(e >> 8)] + (e & 255)) + N21]] + mid[(off[(tf[(e >> 8)] - k + (e & 255))] >> 6) + (tf[(e >> 8)] - k + (e & 255)) + (AB[(ti[(e >> 8)] + (e & 255)) + N21] >> 6)] + top[(off[(tf[(e >> 8)] - k + (e & 255))] >> 12) + (tf[(e >> 8)] - k + (e & 255)) + (AB[(ti[(e >> 8)] + (e & 255)) + N21] >> 12)]) - (inb[off[(tf[(e >> 8)] - k + (e & 255))] + (tf[(e >> 8)] - k + (e & 255)) + AB[(ti[(e >> 8)] + (e & 255))]] + mid[(off[(tf[(e >> 8)] - k + (e & 255))] >> 6) + (tf[(e >> 8)] - k + (e & 255)) + (AB[(ti[(e >> 8)] + (e & 255))] >> 6)] + top[(off[(tf[(e >> 8)] - k + (e & 255))] >> 12) + (tf[(e >> 8)] - k + (e & 255)) + (AB[(ti[(e >> 8)] + (e & 255))] >> 12)])) : (e & 255) < 32 ? 0L : (e & 255) < 96 ? (tp[(e >> 8)] + (e & 255) - 31 <= Math.min(fc[tf[(e >> 8)]], tp[(e >> 8)] | 63) ? (long) (++inb[off[tf[(e >> 8)]] + tf[(e >> 8)] + tp[(e >> 8)] + (e & 255) - 31] & 0) : 0L) : (e & 255) < 160 ? ((tp[(e >> 8)] >> 6) + (e & 255) - 95 <= Math.min(fc[tf[(e >> 8)]] >> 6, (tp[(e >> 8)] >> 6) | 63) ? (long) (++mid[(off[tf[(e >> 8)]] >> 6) + tf[(e >> 8)] + (tp[(e >> 8)] >> 6) + (e & 255) - 95] & 0) : 0L) : (e & 255) < 192 ? ((tp[(e >> 8)] >> 12) + (e & 255) - 159 <= (fc[tf[(e >> 8)]] >> 12) ? (long) (++top[(off[tf[(e >> 8)]] >> 12) + tf[(e >> 8)] + (tp[(e >> 8)] >> 12) + (e & 255) - 159] & 0) : 0L) : 0L).sum()) >= 0)
                 ? ans[0] : "");
     }
 }

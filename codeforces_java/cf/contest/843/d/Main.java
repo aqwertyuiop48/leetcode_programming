@@ -19,20 +19,20 @@ public class Main {
                         && IntStream.range(st[(int) p[1]], st[(int) p[1] + 1]).allMatch(e -> d[eto[e]] <= p[0] + ew[e] || (d[eto[e]] = p[0] + ew[e]) >= 0 && pq.add(new long[]{d[eto[e]], eto[e]}) && true) && false : true) || true)
                 && new int[n + 2] instanceof int[] bh && IntStream.range(0, n + 2).allMatch(i -> (bh[i] = -1) < 0)
                 && new int[n + 1] instanceof int[] inc && IntStream.rangeClosed(0, n).allMatch(i -> (inc[i] = 1 << 29) > 0)
-                && new int[m + n + 6] instanceof int[] en && new int[m + n + 6] instanceof int[] enx && new int[8] instanceof int[] s
+                && new int[m + n + 6] instanceof int[] en && new int[m + n + 6] instanceof int[] enx && new int[10] instanceof int[] s
                 && new long[2] instanceof long[] ln
-                ? IntStream.range(0, q).mapToObj(qi -> o[3 + 3 * m + s[0]] == 1
-                        ? "" + ((s[0] += 2) > 0 ? (d[o[2 + 3 * m + s[0]]] >= INF ? -1 : d[o[2 + 3 * m + s[0]]]) : 0)
-                        : (Integer) o[4 + 3 * m + s[0]] instanceof Integer c && (Integer) Math.min(c, n - 1) instanceof Integer B
-                                && IntStream.range(0, c).allMatch(j -> ew[epos[o[5 + 3 * m + s[0] + j] - 1]]++ > 0 || true)
-                                && (s[0] += 2 + c) > 0 && (en[0] = 1) > 0 && (enx[0] = -1) < 0 && (bh[0] = 0) == 0 && (inc[1] = 0) == 0 && (s[1] = 1) > 0
-                                && (s[3] = 0) == 0 && (s[4] = 0) == 0 && (s[5] = 0) == 0 && (s[6] = 0) == 0 && (s[7] = 0) == 0
-                                && ((IntPredicate) e -> (ln[0] = ew[e] + ln[1] - d[eto[e]] + s[3]) >= inc[eto[e]] || ln[0] > B || (inc[eto[e]] = (int) ln[0]) >= 0 && (en[s[1]] = eto[e]) > 0 && (enx[s[1]] = bh[(int) ln[0]]) >= -1 && (bh[(int) ln[0]] = s[1]++) >= 0) instanceof IntPredicate rel
-                                && IntStream.range(0, 3 * (m + n) + 20).anyMatch(z -> ((s[5] < s[6] ? rel.test(s[5]++)
-                                        : bh[s[3]] == -1 ? s[3]++ >= B ? (s[7] = 1) > 0 : true
-                                                : (s[2] = bh[s[3]]) >= 0 && (bh[s[3]] = enx[s[2]]) >= -1
-                                                        && (inc[en[s[2]]] != s[3] || (s[4] = en[s[2]]) > 0 && (s[5] = st[s[4]]) >= 0 && (s[6] = st[s[4] + 1]) >= 0 && (ln[1] = d[s[4]]) >= 0 && (s[5] >= s[6] || rel.test(s[5]++)))) || true) && s[7] != 0) | true
-                                && IntStream.range(0, s[1]).allMatch(j -> inc[en[j]] == 1 << 29 || (d[en[j]] += inc[en[j]]) >= 0 && (inc[en[j]] = 1 << 29) > 0)
+                && ((IntPredicate) e -> e >= s[3] || (ln[1] = ew[e] + ln[0] - d[eto[e]]) > s[6] || ln[1] >= inc[eto[e]] || ((inc[eto[e]] = (int) ln[1]) >= 0 & (en[s[1]] = eto[e]) > 0 & (enx[s[1]] = bh[(int) ln[1]]) >= -1 & (bh[(int) ln[1]] = s[1]++) >= 0)) instanceof IntPredicate rel
+                && ((IntPredicate) i -> ((s[2] < s[3] || (bh[s[0]] == -1 ? s[0]++ >= s[6] && (s[7] = 1) > 0
+                        : (s[4] = bh[s[0]]) >= 0 && (bh[s[0]] = enx[s[4]]) >= -1 && inc[en[s[4]]] == s[0] && (s[2] = st[en[s[4]]]) >= 0 && (s[3] = st[en[s[4]] + 1]) >= 0 && (ln[0] = d[en[s[4]]] + s[0]) >= 0)) | true)
+                        & rel.test(s[2]) & rel.test(s[2] + 1) & rel.test(s[2] + 2) & rel.test(s[2] + 3) & (s[2] += 4) > 0 & s[7] == 0) instanceof IntPredicate step
+                ? IntStream.range(0, q).mapToObj(qi -> o[3 + 3 * m + s[8]] == 1
+                        ? "" + ((s[8] += 2) > 0 ? (d[o[2 + 3 * m + s[8]]] >= INF ? -1 : d[o[2 + 3 * m + s[8]]]) : 0)
+                        : (Integer) o[4 + 3 * m + s[8]] instanceof Integer c && (Integer) Math.min(c, n - 1) instanceof Integer B
+                                && IntStream.range(0, c).allMatch(j -> ew[epos[o[5 + 3 * m + s[8] + j] - 1]]++ > 0 || true)
+                                && (s[8] += 2 + c) > 0 && (en[0] = 1) > 0 && (enx[0] = -1) < 0 && (bh[0] = 0) == 0 && (inc[1] = 0) == 0 && (s[1] = 1) > 0
+                                && (s[0] = 0) == 0 && (s[2] = 0) == 0 && (s[3] = 0) == 0 && (s[6] = B) >= 0 && (s[7] = 0) == 0
+                                && IntStream.iterate(0, step, i -> i).count() >= 0
+                                && IntStream.iterate(0, j -> j < s[1] && (inc[en[j]] == 1 << 29 || (d[en[j]] += inc[en[j]]) >= 0 & (inc[en[j]] = 1 << 29) > 0 || true), j -> j + 1).count() >= 0
                                 && IntStream.rangeClosed(0, B).allMatch(k -> (bh[k] = -1) < 0) ? "" : "")
                         .filter(x -> !x.isEmpty()).collect(Collectors.joining("\n")) : "");
     }

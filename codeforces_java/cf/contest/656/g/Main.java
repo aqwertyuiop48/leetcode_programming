@@ -1,12 +1,11 @@
-
 import java.util.*;
 import java.util.stream.*;
 
 public class Main {
     public static void main(String[] args) throws Exception {
-        System.out.println(new String(System.in.readAllBytes()).trim().split("\\s+", 4) instanceof String[] p && p.length >= 4 && (Integer) Integer.parseInt(p[1]) instanceof Integer n && (Integer) Integer.parseInt(p[2]) instanceof Integer t
-                && new int[n] instanceof int[] b && new int[1] instanceof int[] c
-                && p[3].chars().filter(ch -> (ch | 32) == 'y' || (ch | 32) == 'n').allMatch(ch -> (b[c[0]++ % n] += (ch | 32) == 'y' ? 1 : 0) >= 0)
-                        ? IntStream.of(b).filter(x -> x >= t).count() : 0);
+        System.out.println(new String(System.in.readAllBytes()).replaceAll("[^0-9A-Za-z]+", " ").trim().split(" ") instanceof String[] p
+                && new int[4096] instanceof int[] cnt && (Integer) Integer.parseInt(p.length > 2 && p[2].matches("[0-9]+") ? p[2] : "1") instanceof Integer t
+                && Arrays.stream(p).skip(3).allMatch(r -> IntStream.range(0, Math.min(r.length(), 4096)).allMatch(j -> (cnt[j] += (r.charAt(j) | 32) == 'y' ? 1 : 0) >= 0))
+                ? IntStream.of(cnt).filter(x -> x > 0 && x >= t).count() : 0);
     }
 }
