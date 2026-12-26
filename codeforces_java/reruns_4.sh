@@ -1,0 +1,1 @@
+for spec in 891:D 888:C 886:E 886:B 884:E 884:C 871:D 870:F 875:E 879:E 878:C 868:F 867:F 866:E 864:F 864:D 863:E 862:B 852:H 856:A 855:B 854:D 854:B; do contest=${spec%:*}; problem=${spec#*:}; source="cf/contest/$contest/$(echo "$problem" | tr "[:upper:]" "[:lower:]")/Main.java"; [ -f "$source" ] || continue; ./cf_java.sh "$contest" "$problem" all 87; done

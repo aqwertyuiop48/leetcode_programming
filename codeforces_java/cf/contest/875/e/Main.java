@@ -13,7 +13,7 @@ public class Main {
                 && IntStream.range(1, n).map(j -> Integer.valueOf(n - j) instanceof Integer i
                     ? (g[0] <= v[2 + i] && v[2 + i] <= g[1] ? (int) ((g[0] = v[2 + i] - d) * 0 + (g[1] = v[2 + i] + d) * 0) : (int) ((g[0] = Math.max(g[0], v[2 + i] - d)) * 0 + (g[1] = Math.min(g[1], v[2 + i] + d)) * 0)) : 0).sum() * 0 == 0
                 && Math.abs(s1 - s2) <= d && (g[0] <= s1 && s1 <= g[1] || g[0] <= s2 && s2 <= g[1])) instanceof LongPredicate ok
-            && new long[]{Math.abs(s1 - s2), 4000000} instanceof long[] bs
+            && new long[]{Math.abs(s1 - s2), 1000000000} instanceof long[] bs
             && IntStream.range(0, 40).map(z -> bs[0] < bs[1] ? (ok.test((bs[0] + bs[1]) / 2) ? (int) (bs[1] = (bs[0] + bs[1]) / 2) : (int) (bs[0] = (bs[0] + bs[1]) / 2 + 1)) : 0).sum() * 0 == 0
             ? bs[0] : "");
     }

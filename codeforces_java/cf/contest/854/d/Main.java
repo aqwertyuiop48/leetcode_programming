@@ -7,7 +7,7 @@ public class Main {
         System.out.println(System.in.readAllBytes() instanceof byte[] raw && new int[raw.length / 2 + 2] instanceof int[] o && new int[4] instanceof int[] st
                 && IntStream.rangeClosed(0, raw.length).map(i -> i < raw.length ? raw[i] : 32).filter(x -> x >= 48 ? ((st[1] = st[1] * 10 + x - 48) | (st[2] = 1)) < 0 : x == 45 ? (st[3] = 1) < 0 : st[2] == 1 && ((o[st[0]++] = st[3] == 1 ? -st[1] : st[1]) | (st[1] = 0) | (st[2] = 0) | (st[3] = 0)) < 0).count() >= 0
                 && (Integer) o[0] instanceof Integer n && (Integer) o[1] instanceof Integer m && (Integer) o[2] instanceof Integer k
-                && (Integer) (IntStream.range(0, m).map(i -> o[3 + 4 * i]).max().getAsInt() + 2) instanceof Integer D
+                && (Integer) (IntStream.range(0, m).map(i -> o[3 + 4 * i]).max().orElse(0) + 2) instanceof Integer D
                 && IntStream.range(0, m).mapToLong(i -> ((long) o[3 + 4 * i] << 20) | i).sorted().toArray() instanceof long[] S
                 && IntStream.range(0, m).map(j -> (int) (S[j] >> 20)).toArray() instanceof int[] dy
                 && IntStream.range(0, m).map(j -> o[4 + 4 * (int) (S[j] & 1048575)]).toArray() instanceof int[] F

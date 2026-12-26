@@ -9,8 +9,8 @@ public class Main {
                 && (Integer) o[0] instanceof Integer n && (Integer) o[1] instanceof Integer k && (Long) 1000000007L instanceof Long M
                 && new long[n + 2] instanceof long[] inv && new long[n + 2] instanceof long[] P
                 && (inv[1] = 1) + (P[1] = 1) > 0
-                && IntStream.rangeClosed(2, n).map(i -> (int) (inv[i] = (M - (M / i) * inv[(int) (M % i)] % M) % M)).sum() >= 0
-                && IntStream.rangeClosed(1, n - 1).map(i -> (int) (P[i + 1] = (P[i] + inv[i] * ((P[i] - P[Math.max(0, i - k)] + M) % M)) % M)).sum() >= 0
+                && IntStream.rangeClosed(2, n).filter(i -> (inv[i] = (M - (M / i) * inv[(int) (M % i)] % M) % M) < 0).count() == 0
+                && IntStream.rangeClosed(1, n - 1).filter(i -> (P[i + 1] = (P[i] + inv[i] * ((P[i] - P[Math.max(0, i - k)] + M) % M)) % M) < 0).count() == 0
                 ? (Object) (((LongStream.rangeClosed(1, n).reduce(1, (x, y) -> x * y % M) - LongStream.rangeClosed(1, n - 1).reduce(1, (x, y) -> x * y % M) * P[n] % M) % M + M) % M) : "");
     }
 }
